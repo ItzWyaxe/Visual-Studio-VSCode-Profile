@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.GetFirstSlotByItem(${1:items}, ${2:itemName})</string>
+	<key>name</key>
+	<string>QBCore.Player.GetFirstSlotByItem - Get first slot of Item</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerGetFirstSlotByItem</string>
+	<key>uuid</key>
+	<string>B43E979E-13FB-5AE0-979B-CD642F734BE4</string>
+</dict>
+</plist>

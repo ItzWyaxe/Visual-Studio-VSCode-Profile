@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX = exports['es_extended']:getSharedObject()</string>
+	<key>name</key>
+	<string>ESX.SharedObject - sharedObject</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXSharedObject</string>
+	<key>uuid</key>
+	<string>C29FA3D0-452B-50DF-9B7E-6E91CA60518D</string>
+</dict>
+</plist>

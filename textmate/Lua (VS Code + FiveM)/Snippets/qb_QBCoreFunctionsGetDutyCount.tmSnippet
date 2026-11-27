@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetDutyCount(${1:job})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetDutyCount - Returns only the amount of players on duty for the specified job</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetDutyCount</string>
+	<key>uuid</key>
+	<string>DEC412A4-F376-5D53-9F71-88B2CF6A2902</string>
+</dict>
+</plist>

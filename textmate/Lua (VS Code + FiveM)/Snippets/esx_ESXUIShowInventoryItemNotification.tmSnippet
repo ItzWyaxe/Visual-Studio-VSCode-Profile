@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.UI.ShowInventoryItemNotification(add, item, count)</string>
+	<key>name</key>
+	<string>ESX.UI.ShowInventoryItemNotification - ShowInventoryItemNotification</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXUIShowInventoryItemNotification</string>
+	<key>uuid</key>
+	<string>B1C0573D-0B14-556E-A33B-83C2504D5610</string>
+</dict>
+</plist>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserSettings>
+  <ApplicationIdentity version="18.0"/>
+  <ToolsOptions>
+    <ToolsOptionsCategory name="Environment" RegisteredName="Environment">
+      <ToolsOptionsSubCategory name="TaskList" RegisteredName="TaskList" PackageName="ErrorListPackage">
+        <PropertyValue name="CommentTokens" ArrayType="VT_BSTR" ArrayElementCount="7">
+          <PropertyValue name="0">HACK:2</PropertyValue>
+          <PropertyValue name="1">TODO:2</PropertyValue>
+          <PropertyValue name="2">UNDONE:2</PropertyValue>
+          <PropertyValue name="3">UnresolvedMergeConflict:3</PropertyValue>
+          <PropertyValue name="4">BUG:3</PropertyValue>
+          <PropertyValue name="5">FIXME:3</PropertyValue>
+          <PropertyValue name="6">XXX:2</PropertyValue>
+        </PropertyValue>
+      </ToolsOptionsSubCategory>
+    </ToolsOptionsCategory>
+  </ToolsOptions>
+  <Category name="Environment_Group" RegisteredName="Environment_Group">
+    <Category name="Environment_FontsAndColors" Category="{1EDA5DD4-927A-43a7-810E-7FD247D0DA1D}" Package="{DA9FB551-C724-11d0-AE1F-00A0C90FFFC3}" RegisteredName="Environment_FontsAndColors" PackageName="Visual Studio Environment Package">
+      <PropertyValue name="Version">2</PropertyValue>
+      <FontsAndColors Version="2.0">
+        <Categories>
+          <Category GUID="{A27B4E24-A735-4D1D-B8E7-9716E1E3D8E0}" FontName="Consolas" FontSize="11" CharSet="1" FontIsDefault="No">
+            <Items>
+              <Item Name="Comment - Important" Foreground="0x00002DFF" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Comment - Question" Foreground="0x00DB9834" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Comment - Task" Foreground="0x00008CFF" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Comment - Crossed" Foreground="0x00474747" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 1" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 2" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 3" Foreground="0x00C2B656" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 4" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 5" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 6" Foreground="0x00C2B656" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 7" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 8" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 9" Foreground="0x00C2B656" Background="0x02000000" BoldFont="No"/>
+            </Items>
+          </Category>
+        </Categories>
+      </FontsAndColors>
+    </Category>
+    <Category name="Environment_KeyBindings" Category="{F09035F1-80D2-4312-8EC4-4D354A4BCB4C}" Package="{DA9FB551-C724-11d0-AE1F-00A0C90FFFC3}" RegisteredName="Environment_KeyBindings" PackageName="Visual Studio Environment Package">
+      <Version>18.0.0.0</Version>
+      <KeyboardShortcuts>
+        <ShortcutsScheme>Visual Studio Code</ShortcutsScheme>
+        <UserShortcuts>
+          <Shortcut Command="Edit.ToggleWordWrap" Scope="Text Editor">Shift+Alt+Z</Shortcut>
+          <RemoveShortcut Command="Edit.ToggleWordWrap" Scope="Text Editor">Alt+Z</RemoveShortcut>
+        <Shortcut Command="View.Terminal" Scope="Global">Ctrl+ö</Shortcut><Shortcut Command="View.Terminal" Scope="Global">Ctrl+0</Shortcut></UserShortcuts>
+      </KeyboardShortcuts>
+    </Category>
+  </Category>
+</UserSettings>

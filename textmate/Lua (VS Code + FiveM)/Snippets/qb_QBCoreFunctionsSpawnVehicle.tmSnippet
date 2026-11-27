@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.SpawnVehicle(model, cb, coords, isnetworked, teleportInto)</string>
+	<key>name</key>
+	<string>QBCore.Functions.SpawnVehicle - Spawn vehicle</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsSpawnVehicle</string>
+	<key>uuid</key>
+	<string>BF5A34E4-3AFA-5231-92BA-B3A78EAF6CC3</string>
+</dict>
+</plist>

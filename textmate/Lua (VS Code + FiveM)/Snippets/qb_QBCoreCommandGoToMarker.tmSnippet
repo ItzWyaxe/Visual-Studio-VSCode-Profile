@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>AddEventHandler('QBCore:Command:GoToMarker', function()
+
+end</string>
+	<key>name</key>
+	<string>QBCore:Command:GoToMarker - AddEventHandler on Teleport to Marker command ran</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreCommandGoToMarker</string>
+	<key>uuid</key>
+	<string>01525F93-344A-5FDD-AF7A-60E67BF63C45</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Streaming.RequestNamedPtfx(asset, cb)</string>
+	<key>name</key>
+	<string>ESX.Streaming.RequestNamedPtfxAsset - RequestNamedPtfxAsset</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXStreamingRequestNamedPtfxAsset</string>
+	<key>uuid</key>
+	<string>A7CEFA86-8459-5F1E-AE3E-921B922E11C4</string>
+</dict>
+</plist>

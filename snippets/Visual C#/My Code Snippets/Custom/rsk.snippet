@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>Szöveg bekérése kérdéssel</Title><Shortcut>rsk</Shortcut><Description>Kiír egy kérdést, majd szöveget olvas be.</Description><Author>Saját snippet</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Declarations><Literal><ID>p1</ID><ToolTip>Add meg a szöveget</ToolTip><Default>Add meg a szöveget</Default></Literal><Literal><ID>p2</ID><ToolTip>Text</ToolTip><Default>Text</Default></Literal></Declarations><Code Language="CSharp" Delimiter="~"><![CDATA[Console.Write("~p1~: ");
+string ~p2~ = Console.ReadLine() ?? "";~end~]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

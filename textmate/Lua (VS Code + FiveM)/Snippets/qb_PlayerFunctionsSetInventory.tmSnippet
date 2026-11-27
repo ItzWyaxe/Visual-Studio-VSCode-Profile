@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.SetInventory(${1:items}, ${2:dontUpdateChat})</string>
+	<key>name</key>
+	<string>Player.Functions.SetInventory - Set Player inventory</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsSetInventory</string>
+	<key>uuid</key>
+	<string>A3ADE2F5-7247-5F5D-B447-AC52F058CB5E</string>
+</dict>
+</plist>

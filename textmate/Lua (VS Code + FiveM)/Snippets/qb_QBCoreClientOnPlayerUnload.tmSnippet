@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>AddEventHandler('QBCore:Client:OnPlayerUnload', function()
+
+end</string>
+	<key>name</key>
+	<string>QBCore:Client:OnPlayerUnload - AddEventHandler on Player Unloaded</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreClientOnPlayerUnload</string>
+	<key>uuid</key>
+	<string>7870CF3B-C7E8-521F-BCB1-E9FC62507CF6</string>
+</dict>
+</plist>

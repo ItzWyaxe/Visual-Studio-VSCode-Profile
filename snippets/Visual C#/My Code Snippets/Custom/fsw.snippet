@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>Fájlba írás</Title><Shortcut>fsw</Shortcut><Description>Fájlba ír, a kurzor rögtön a kiírandó szöveg helyére kerül.</Description><Author>Saját snippet</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Imports><Import><Namespace>System.IO</Namespace></Import></Imports><Declarations><Literal><ID>p1</ID><ToolTip>Writer</ToolTip><Default>Writer</Default></Literal><Literal><ID>p2</ID><ToolTip>ki.txt</ToolTip><Default>ki.txt</Default></Literal></Declarations><Code Language="CSharp" Delimiter="~"><![CDATA[using (StreamWriter ~p1~ = new StreamWriter("~p2~"))
+{
+	~p1~.WriteLine($"~end~");
+}]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

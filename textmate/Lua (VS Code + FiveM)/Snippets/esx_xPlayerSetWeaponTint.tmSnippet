@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.setWeaponTint(weaponName, weaponTintIndex)</string>
+	<key>name</key>
+	<string>xPlayer.setWeaponTint - setWeaponTint</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerSetWeaponTint</string>
+	<key>uuid</key>
+	<string>F1B95F07-2A76-5D35-A576-69138DB0431F</string>
+</dict>
+</plist>

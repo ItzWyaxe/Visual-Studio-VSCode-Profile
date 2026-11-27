@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Math.Trim(val)</string>
+	<key>name</key>
+	<string>ESX.Math.Trim - Math.Trim</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXMathTrim</string>
+	<key>uuid</key>
+	<string>18B5EA97-3218-5D03-978C-3FF02BE99D77</string>
+</dict>
+</plist>

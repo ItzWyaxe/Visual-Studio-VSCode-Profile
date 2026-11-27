@@ -1,0 +1,257 @@
+[
+    {
+        "Name":  "AccentFillAlt",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FFB3D7F7"
+    },
+    {
+        "Name":  "AccentFillDefault",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF61AFEF"
+    },
+    {
+        "Name":  "AccentFillSecondary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "E561AFEF"
+    },
+    {
+        "Name":  "AccentFillTertiary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "CC61AFEF"
+    },
+    {
+        "Name":  "AccentFillSenary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "1F61AFEF"
+    },
+    {
+        "Name":  "AccentFillSelectedTextBackground",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF3E4451"
+    },
+    {
+        "Name":  "AccentFillSelectedTextBackgroundSubtle",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "6661AFEF"
+    },
+    {
+        "Name":  "AccentTextFillPrimary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FFB3D7F7"
+    },
+    {
+        "Name":  "AccentTextFillSecondary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FFB3D7F7"
+    },
+    {
+        "Name":  "AccentTextFillTertiary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF61AFEF"
+    },
+    {
+        "Name":  "CardStrokeDefaultSolid",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF181A1F"
+    },
+    {
+        "Name":  "CardStrokeDefaultSolidAlt",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF16181D"
+    },
+    {
+        "Name":  "ControlFillActiveInput",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "B21E2227"
+    },
+    {
+        "Name":  "ControlOnImageFillDefault",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "B21E2227"
+    },
+    {
+        "Name":  "ControlOnImageFillSecondary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF1B1E23"
+    },
+    {
+        "Name":  "ControlOnImageFillTertiary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF16181D"
+    },
+    {
+        "Name":  "HyperlinkFillPrimary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF61AFEF"
+    },
+    {
+        "Name":  "HyperlinkFillSecondary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF61AFEF"
+    },
+    {
+        "Name":  "HyperlinkFillTertiary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "E661AFEF"
+    },
+    {
+        "Name":  "LayerFillDefault",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "4D3E4452"
+    },
+    {
+        "Name":  "SmokeFillInverse",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "B21E2227"
+    },
+    {
+        "Name":  "SolidBackgroundFillBase",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF21252B"
+    },
+    {
+        "Name":  "SolidBackgroundFillBaseAlt",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF16181D"
+    },
+    {
+        "Name":  "SolidBackgroundFillSecondary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF1E2227"
+    },
+    {
+        "Name":  "SolidBackgroundFillTertiary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF1E2227"
+    },
+    {
+        "Name":  "SolidBackgroundFillQuaternary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF2C313A"
+    },
+    {
+        "Name":  "SolidBackgroundFillQuinary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF323842"
+    },
+    {
+        "Name":  "SolidBackgroundFillSenary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF3E4451"
+    },
+    {
+        "Name":  "SurfaceBackgroundFillDefault",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF2C313A"
+    },
+    {
+        "Name":  "SurfaceStrokeDefault",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "665C6370"
+    },
+    {
+        "Name":  "SystemFillAttention",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF61AFEF"
+    },
+    {
+        "Name":  "SystemFillSolidAttentionBackground",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF2C313A"
+    },
+    {
+        "Name":  "SystemFillSolidNeutralBackground",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF2C313A"
+    },
+    {
+        "Name":  "TextFillPrimary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FFABB2BF"
+    },
+    {
+        "Name":  "TextFillSecondary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF9DA5B4"
+    },
+    {
+        "Name":  "TextFillTertiary",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "FF7F848E"
+    },
+    {
+        "Name":  "TextFillDisabled",
+        "Category":  "73708ded-2d56-4aad-b8eb-73b20d3f4bff",
+        "Background":  "5DABB2BF"
+    },
+    {
+        "Name":  "EnvironmentBackground",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF1E2227"
+    },
+    {
+        "Name":  "EnvironmentBody",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF1E2227"
+    },
+    {
+        "Name":  "EnvironmentBodyText",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FFABB2BF"
+    },
+    {
+        "Name":  "EnvironmentBorder",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF3E4452"
+    },
+    {
+        "Name":  "EnvironmentBorderInactive",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF2C313A"
+    },
+    {
+        "Name":  "EnvironmentHeader",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF23272E"
+    },
+    {
+        "Name":  "EnvironmentHeaderInactive",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF23272E"
+    },
+    {
+        "Name":  "EnvironmentTab",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF23272E"
+    },
+    {
+        "Name":  "EnvironmentTabInactive",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF1E2227"
+    },
+    {
+        "Name":  "EnvironmentIndicator",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "665C6370"
+    },
+    {
+        "Name":  "EnvironmentLayeredBackground",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "4D3E4452"
+    },
+    {
+        "Name":  "EnvironmentLogo",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF61AFEF"
+    },
+    {
+        "Name":  "StatusBarBackgroundFillRest",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF1E2227"
+    },
+    {
+        "Name":  "StatusBarTextFillRest",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF9DA5B4"
+    }
+]

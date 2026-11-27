@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.IsPlayerLoaded()</string>
+	<key>name</key>
+	<string>ESX.IsPlayerLoaded - IsPlayerLoaded</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXIsPlayerLoaded</string>
+	<key>uuid</key>
+	<string>E3BD6CA5-2204-558F-B949-FFF3F9B9B04F</string>
+</dict>
+</plist>

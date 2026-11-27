@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.TriggerCallback(${1:callbackName}, function(${2:data})
+
+end)</string>
+	<key>name</key>
+	<string>QBCore.Functions.TriggerCallback - Trigger a Server Callback</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsTriggerCallback</string>
+	<key>uuid</key>
+	<string>A61EB45A-3D60-5B76-9C68-9C5E328AD3C6</string>
+</dict>
+</plist>

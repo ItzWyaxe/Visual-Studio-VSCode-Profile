@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.GetTotalWeight(${1:items})</string>
+	<key>name</key>
+	<string>QBCore.Player.GetTotalWeight - Get Total Weight</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerGetTotalWeight</string>
+	<key>uuid</key>
+	<string>926E9863-E481-5885-A0E8-33D03937ED3B</string>
+</dict>
+</plist>

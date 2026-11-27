@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Scaleform.RequestScaleformMovie(movie)</string>
+	<key>name</key>
+	<string>ESX.Scaleform.RequestScaleformMovie - RequestScaleformMovie</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXScaleformRequestScaleformMovie</string>
+	<key>uuid</key>
+	<string>DE1B43F0-5474-553E-9B6D-7E8975EBDD2B</string>
+</dict>
+</plist>

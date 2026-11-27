@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.LoadModel(model)</string>
+	<key>name</key>
+	<string>QBCore.Functions.LoadModel - Load Model</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsLoadModel</string>
+	<key>uuid</key>
+	<string>015C8CF4-E4A6-5609-8C52-79FF4DBFE579</string>
+</dict>
+</plist>

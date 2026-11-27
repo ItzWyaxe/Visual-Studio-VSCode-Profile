@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>exports['qb-core']:GetCoreVersion(${1:InvokingResource})</string>
+	<key>name</key>
+	<string>GetCoreVersion - Get core Version of Resource</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>GetCoreVersion</string>
+	<key>uuid</key>
+	<string>10372D37-9D9F-558F-A527-4DCD874B98E6</string>
+</dict>
+</plist>

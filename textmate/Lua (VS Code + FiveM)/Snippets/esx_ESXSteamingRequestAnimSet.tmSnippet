@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Steaming.RequestAnimSet(set, cb)</string>
+	<key>name</key>
+	<string>ESX.Steaming.RequestAnimSet - RequestAnimSet</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXSteamingRequestAnimSet</string>
+	<key>uuid</key>
+	<string>623E499B-9F45-5AE3-8B80-620BC6ABEADC</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>exports['qb-core']:DrawText(${1:text}, ${2:position})</string>
+	<key>name</key>
+	<string>DrawText - Draw Text Function</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>DrawText</string>
+	<key>uuid</key>
+	<string>A994F5A3-BA71-5EED-AE54-44A9CBF0BD3E</string>
+</dict>
+</plist>

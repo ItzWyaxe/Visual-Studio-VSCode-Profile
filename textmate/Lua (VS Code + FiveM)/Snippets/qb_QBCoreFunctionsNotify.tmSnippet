@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.Notify(${1:text}, ${2:texttype}, ${3:length})</string>
+	<key>name</key>
+	<string>QBCore.Functions.Notify - Notify</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsNotify</string>
+	<key>uuid</key>
+	<string>6EC80204-FACD-5709-A31B-203DD663983B</string>
+</dict>
+</plist>

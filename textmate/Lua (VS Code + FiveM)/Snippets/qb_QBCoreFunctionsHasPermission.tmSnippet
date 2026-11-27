@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.HasPermission(${1:source}, ${2:permission})</string>
+	<key>name</key>
+	<string>QBCore.Functions.HasPermission - Does the player have specified permission</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsHasPermission</string>
+	<key>uuid</key>
+	<string>D8ADE026-CDC6-5291-926D-537261233CD7</string>
+</dict>
+</plist>

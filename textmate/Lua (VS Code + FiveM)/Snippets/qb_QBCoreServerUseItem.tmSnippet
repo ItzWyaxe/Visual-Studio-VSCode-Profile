@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerServerEvent('QBCore:Server:UseItem', ${1:item})</string>
+	<key>name</key>
+	<string>QBCore:Server:UseItem - Use Item</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreServerUseItem</string>
+	<key>uuid</key>
+	<string>B448ADF8-FA22-5AC1-9322-CE79991192B2</string>
+</dict>
+</plist>

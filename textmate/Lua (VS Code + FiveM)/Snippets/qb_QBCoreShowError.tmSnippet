@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.ShowError(${1:resource}, ${2:msg})</string>
+	<key>name</key>
+	<string>QBCore.ShowError - Print an Error Mesagge</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreShowError</string>
+	<key>uuid</key>
+	<string>214FC525-2268-5CA6-ADD4-C1071E1B724B</string>
+</dict>
+</plist>

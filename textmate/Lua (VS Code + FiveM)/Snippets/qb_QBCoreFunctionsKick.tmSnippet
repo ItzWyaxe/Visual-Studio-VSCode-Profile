@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.Kick(${1:source}, ${2:reason}, ${3:kickReason}, ${4:deferrals})</string>
+	<key>name</key>
+	<string>QBCore.Functions.Kick - Kick Player</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsKick</string>
+	<key>uuid</key>
+	<string>29619FCD-9ECD-5BE8-9069-5DDB151BBEA3</string>
+</dict>
+</plist>

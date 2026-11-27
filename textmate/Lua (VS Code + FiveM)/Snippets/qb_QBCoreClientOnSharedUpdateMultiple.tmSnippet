@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerEvent('QBCore:Client:OnSharedUpdateMultiple, ${1:tableName}, ${2:values})</string>
+	<key>name</key>
+	<string>QBCore:Client:OnSharedUpdateMultiple - OnSharedUpdateMultiple</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreClientOnSharedUpdateMultiple</string>
+	<key>uuid</key>
+	<string>76AB8CF4-9FD4-5FAC-85E8-0E5A0836AA48</string>
+</dict>
+</plist>

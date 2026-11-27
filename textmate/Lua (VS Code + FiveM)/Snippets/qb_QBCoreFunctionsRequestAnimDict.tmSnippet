@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.RequestAnimDict(${1:animDict})</string>
+	<key>name</key>
+	<string>QBCore.Functions.RequestAnimDict - Request a Animation Dictionary</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsRequestAnimDict</string>
+	<key>uuid</key>
+	<string>0F9AA808-124B-5F19-ACE1-C2C69CDE9004</string>
+</dict>
+</plist>

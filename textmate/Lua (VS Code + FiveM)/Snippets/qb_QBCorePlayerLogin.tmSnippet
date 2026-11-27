@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.Login(${1:source}, ${2:citizenid}, ${3:newData})</string>
+	<key>name</key>
+	<string>QBCore.Player.Login - Log In Player</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerLogin</string>
+	<key>uuid</key>
+	<string>5CEDE5A4-6603-5099-9B83-A303131BCD1C</string>
+</dict>
+</plist>

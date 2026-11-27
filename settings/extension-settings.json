@@ -1,0 +1,368 @@
+[
+    {
+        "Key":  "BetterComments",
+        "Name":  "Size",
+        "Kind":  "String",
+        "Value":  "0"
+    },
+    {
+        "Key":  "BetterComments",
+        "Name":  "Opacity",
+        "Kind":  "String",
+        "Value":  "1"
+    },
+    {
+        "Key":  "BetterComments",
+        "Name":  "Italic",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "BetterComments",
+        "Name":  "StrikethroughDoubleComments",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "BetterComments",
+        "Name":  "UnderlineImportantComments",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "BetterComments",
+        "Name":  "HighlightTaskKeywordOnly",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "Enabled",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "Timeout",
+        "Kind":  "DWord",
+        "Value":  400
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "CycleLength",
+        "Kind":  "DWord",
+        "Value":  3
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "CurlyBrackets",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "CurlyBracketsUseGlobalStack",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "Parentheses",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "ParenthesesUseGlobalStack",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "SquareBrackets",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "SquareBracketsUseGlobalStack",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "AngleBrackets",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "AngleBracketsUseGlobalStack",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "VerticalAdornments",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "XmlTags",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "RainbowBraces.General",
+        "Name":  "ExperimentalCPlusPlusGenerics",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "BookmarkStudio.General",
+        "Name":  "InterceptBuiltInCommands",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "BookmarkStudio.General",
+        "Name":  "SortMode",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "BookmarkStudio.General",
+        "Name":  "GroupMode",
+        "Kind":  "DWord",
+        "Value":  2
+    },
+    {
+        "Key":  "GitHubActionsVS.ExtensionOptions",
+        "Name":  "RefreshActiveJobs",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "ReflowOnFormatDocument",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "ReflowOnPaste",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "ReflowOnTyping",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "CustomTags",
+        "Kind":  "String",
+        "Value":  "XXX"
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "FileExtensionsToScan",
+        "Kind":  "String",
+        "Value":  ".cs,.vb,.fs,.cpp,.c,.h,.hpp,.cc,.cxx,.js,.ts,.jsx,.tsx,.css,.scss,.less,.html,.htm,.xml,.xaml,.json,.yaml,.yml,.ps1,.psm1,.sql,.md,.razor,.cshtml,.vbhtml,.py,.rb,.go,.rs,.java,.kt,.swift,.php,.txt,.toml,.ini,.cfg,.sh,.bat,.cmd,.lua"
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "FoldersToIgnore",
+        "Kind":  "String",
+        "Value":  "node_modules,bin,obj,.git,.vs,.svn,packages,.nuget,bower_components,vendor,dist,build,out,target,.idea,.vscode,__pycache__,.pytest_cache,coverage,.nyc_output,venv,.venv"
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "MaxLineLength",
+        "Kind":  "DWord",
+        "Value":  120
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "UseCompactStyleForShortSummaries",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "PreserveBlankLines",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "PreserveStandaloneParaTags",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "CollapseCommentsOnFileOpen",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "EnableCommentTagHighlighting",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "EnablePrefixHighlighting",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "TagPrefixes",
+        "Kind":  "String",
+        "Value":  "@, $"
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "EnableScrollbarMarkers",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "EnableIssueLinks",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "CommentRenderingMode",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "LeftBorder",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "EditTrigger",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "ScanSolutionOnLoad",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "CommentsVS.Options.General",
+        "Name":  "CodeAnchorScope",
+        "Kind":  "DWord",
+        "Value":  0
+    },
+    {
+        "Key":  "VSPets.Options.General",
+        "Name":  "AutoSpawnOnStartup",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "VSPets.Options.General",
+        "Name":  "PetSpeed",
+        "Kind":  "DWord",
+        "Value":  2
+    },
+    {
+        "Key":  "VSPets.Options.General",
+        "Name":  "EnableIdleAnimations",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "VSPets.Options.General",
+        "Name":  "EnableRandomBehaviors",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "VSPets.Options.General",
+        "Name":  "RememberPets",
+        "Kind":  "DWord",
+        "Value":  1
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\SelectionTodoHighlighter\\Options",
+        "Name":  "TodoWords",
+        "Kind":  "String",
+        "Value":  "2*System.String*\\b(TODO|FIXME|BUG|HACK|XXX)\\b"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\SelectionTodoHighlighter\\Options",
+        "Name":  "SelectWholeWord",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*False"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\SelectionTodoHighlighter\\Options",
+        "Name":  "SelectLetterOrDigitOnly",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*False"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\SelectionTodoHighlighter\\Options",
+        "Name":  "SearchWholeWordsOnly",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*False"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\SelectionTodoHighlighter\\Options",
+        "Name":  "SearchTodoCaseSensitive",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*True"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\InlineErrorAdornment\\OptionsPageGrid",
+        "Name":  "InlineErrorsEnabled",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*True"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\InlineErrorAdornment\\OptionsPageGrid",
+        "Name":  "ShowWarningsInline",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*True"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\InlineErrorAdornment\\OptionsPageGrid",
+        "Name":  "ShowSuggestionsInline",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*False"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\InlineErrorAdornment\\OptionsPageGrid",
+        "Name":  "ShowUnknownsInline",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*False"
+    },
+    {
+        "Key":  "ApplicationPrivateSettings\\InlineErrorAdornment\\OptionsPageGrid",
+        "Name":  "ShowNullErrors",
+        "Kind":  "String",
+        "Value":  "2*System.Boolean*False"
+    },
+    {
+        "Key":  "Text Editor\\Global Options",
+        "Name":  "TextView/ZoomLevel",
+        "Kind":  "DWord",
+        "Value":  90
+    }
+]

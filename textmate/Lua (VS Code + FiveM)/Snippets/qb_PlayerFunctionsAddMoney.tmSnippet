@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.AddMoney(${1:moneytype}, ${2:amount}, ${3:reason})</string>
+	<key>name</key>
+	<string>Player.Functions.AddMoney - Give Player money</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsAddMoney</string>
+	<key>uuid</key>
+	<string>0ABA5EA1-AA69-5FA9-BC6D-642D5D2ED5FF</string>
+</dict>
+</plist>

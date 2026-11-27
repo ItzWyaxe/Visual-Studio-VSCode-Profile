@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>exports['qb-core']:AddItem(${1:itemname}, ${2:itemInfo})</string>
+	<key>name</key>
+	<string>AddItem - Create Item</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>AddItem</string>
+	<key>uuid</key>
+	<string>50C9D5F3-7136-505A-BAF0-F26688ECC14F</string>
+</dict>
+</plist>

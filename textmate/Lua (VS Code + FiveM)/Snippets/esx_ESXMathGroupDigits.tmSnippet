@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Math.GroupDigits(val)</string>
+	<key>name</key>
+	<string>ESX.Math.GroupDigits - Math.GroupDigits</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXMathGroupDigits</string>
+	<key>uuid</key>
+	<string>DAB4DEB1-C3CF-52D2-B9C6-80E6E084BECD</string>
+</dict>
+</plist>

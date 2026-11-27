@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerEvent('QBCore:Command:ShowMe3D, ${1:senderId}, ${2:msg})</string>
+	<key>name</key>
+	<string>QBCore:Command:ShowMe3D - ShowMe3D</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreCommandShowMe3D</string>
+	<key>uuid</key>
+	<string>68EC33EF-A66B-5616-B1CE-060F346D1A62</string>
+</dict>
+</plist>

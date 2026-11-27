@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>AddEventHandler('QBCore:Command:TeleportToPlayer', function()
+
+end</string>
+	<key>name</key>
+	<string>QBCore:Command:TeleportToPlayer - AddEventHandler on Teleport to player ran</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreCommandTeleportToPlayer</string>
+	<key>uuid</key>
+	<string>DDD3ED5A-3D98-588C-B306-95C986A81F7F</string>
+</dict>
+</plist>

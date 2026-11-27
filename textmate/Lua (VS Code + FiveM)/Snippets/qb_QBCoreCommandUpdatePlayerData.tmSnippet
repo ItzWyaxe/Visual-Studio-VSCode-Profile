@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerServerEvent('QBCore:Player:UpdatePlayerData')</string>
+	<key>name</key>
+	<string>QBCore:Command:UpdatePlayerData - Update Player Data</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreCommandUpdatePlayerData</string>
+	<key>uuid</key>
+	<string>9BC09941-A90F-5821-AB0F-27716582F9CC</string>
+</dict>
+</plist>

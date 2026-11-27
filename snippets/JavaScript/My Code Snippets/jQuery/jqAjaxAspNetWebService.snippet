@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>jqAjaxAspNetWebService</Title><Shortcut>jqAjaxAspNetWebService</Shortcut><Description>Perform an asynchronous HTTP (Ajax) request to a ASP.NET web service.</Description><Author>converted from VS Code</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Declarations><Literal><ID>p1</ID><ToolTip>dataType</ToolTip><Default>dataType</Default></Literal><Literal><ID>p2</ID><ToolTip>url</ToolTip><Default>url</Default></Literal><Literal><ID>p3</ID><ToolTip>data</ToolTip><Default>data</Default></Literal></Declarations><Code Language="JavaScript" Delimiter="~"><![CDATA[$.ajax({
+	type: "POST",
+	contentType: "application/json; charset=utf-8",
+	dataType: "~p1~",
+	url: "~p2~",
+	data: "~p3~",
+	success: function (response) {
+		~end~
+	}
+});]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

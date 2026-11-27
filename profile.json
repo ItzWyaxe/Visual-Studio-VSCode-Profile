@@ -1,0 +1,391 @@
+{
+    "ExportedAt":  "2026-11-25 01:42",
+    "VisualStudio":  "18.12.1",
+    "InstanceId":  "56844b1a",
+    "SourceMachineHash":  "4ec598dedf4add56e956e674d62f97b15c44f5adb9670c2016680bd3487b87aef3491b55c4b3de2c2603b063abb27d4450089173efc8cf924ce9a23fa20fa0c5",
+    "GitConfig":  {
+                      "init.defaultBranch":  "main",
+                      "fetch.prune":  "true",
+                      "pull.rebase":  "false",
+                      "http.sslBackend":  "schannel",
+                      "core.excludesFile":  "~/.gitignore_global"
+                  },
+    "ExtensionSettingsKeys":  [
+        "BetterComments",
+        "RainbowBraces.General",
+        "BookmarkStudio.General",
+        "GitHubActionsVS.ExtensionOptions",
+        "CommentsVS.Options.General",
+        "VSPets.Options.General",
+        "MarkdownEditor2022.AdvancedOptions",
+        "InlineErrors",
+        "ApplicationPrivateSettings\\SelectionTodoHighlighter",
+        "ApplicationPrivateSettings\\MaterialFolderIcons",
+        "ApplicationPrivateSettings\\InlineErrorAdornment",
+        "Text Editor\\Global Options"
+    ],
+    "Extensions":  [
+                       {
+                           "Name":  "Claude Code Extension for Visual Studio",
+                           "Id":  "ClaudeCodeExtension.87de5d13-743e-46b3-b05e-24e1cbeca0c3",
+                           "Version":  "316.0",
+                           "Marketplace":  "dliedke.ClaudeCodeExtension",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\dliedke.ClaudeCodeExtension.vsix",
+                                                "Version":  "316.0",
+                                                "Targets":  [
+                                                                "[17.0, 19.0)",
+                                                                "[17.0,19.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Visual Studio Show Inline Errors",
+                           "Id":  "InlineErrorAdornment.a0918553-b2ac-46fc-b5d6-9d7284b9f2fa",
+                           "Version":  "2.5.2022.2019",
+                           "Marketplace":  "AlexanderGayko.ShowInlineErrors",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\AlexanderGayko.ShowInlineErrors.vsix",
+                                                "Version":  "2.5.2022.2019",
+                                                "Targets":  [
+                                                                "[17.0, 18.0)",
+                                                                "[16.0,17.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Markdown Editor v2",
+                           "Id":  "MarkdownEditor2022.2347dc70-1875-4775-bf48-f2b9fdfee8d4",
+                           "Version":  "2.0.464",
+                           "Marketplace":  "MadsKristensen.MarkdownEditor2",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\MadsKristensen.MarkdownEditor2.vsix",
+                                                "Version":  "2.0.464",
+                                                "Targets":  [
+                                                                "[17.0, 19.0)",
+                                                                "[17.0,19.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "One Dark Pro Darker",
+                           "Id":  "OneDarkProDarker.c6875091-0611-4ce6-b597-22d865b6a8a7",
+                           "Version":  "1.2.0",
+                           "Marketplace":  "byjokese.one-dark-pro-darker",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\byjokese.one-dark-pro-darker.vsix",
+                                                "Version":  "1.2.0",
+                                                "Targets":  [
+                                                                "[17.0, 18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "GitHub Actions",
+                           "Id":  "TimHeuer.GitHubActions",
+                           "Version":  "0.1.110",
+                           "Marketplace":  "TimHeuer.GitHubActionsVS",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\TimHeuer.GitHubActionsVS.vsix",
+                                                "Version":  "0.1.110",
+                                                "Targets":  [
+                                                                "[17.0, 19.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "File Icons",
+                           "Id":  "3a7b4930-a5fb-46ec-a9b8-9610c8f953b8",
+                           "Version":  "3.0.13",
+                           "Marketplace":  "MadsKristensen.FileIcons",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\MadsKristensen.FileIcons.vsix",
+                                                "Version":  "3.0.13",
+                                                "Targets":  [
+                                                                "[17.14,19.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            },
+                                            {
+                                                "Vsix":  "extensions\\legacy\\MadsKristensen.FileIcons-2.8.244.vsix",
+                                                "Version":  "2.8.244",
+                                                "Targets":  [
+                                                                "[15.0,17.0)",
+                                                                "[17.0,19.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Selection and TODO Highlighter",
+                           "Id":  "SelectionTodoHighlighter.a8364b11-2b36-416a-8e18-18c97507b332",
+                           "Version":  "2.0",
+                           "Marketplace":  "ygoe.SelectionTodoHighlighter",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\ygoe.SelectionTodoHighlighter.vsix",
+                                                "Version":  "2.0",
+                                                "Targets":  [
+                                                                "[17.0,18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "CSV Editor",
+                           "Id":  "CSVEditor.5164fa67-5caa-4d84-9087-bbaedc2a5539",
+                           "Version":  "1.0.39",
+                           "Marketplace":  "MadsKristensen.CSVEditor",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\MadsKristensen.CSVEditor.vsix",
+                                                "Version":  "1.0.39",
+                                                "Targets":  [
+                                                                "[17.0,)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Comment Studio",
+                           "Id":  "CommentsVS.38981599-e7f2-4db8-bf34-85b325aec2b6",
+                           "Version":  "1.0.223",
+                           "Marketplace":  "MadsKristensen.CommentsVS",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\MadsKristensen.CommentsVS.vsix",
+                                                "Version":  "1.0.223",
+                                                "Targets":  [
+                                                                "[17.0, 18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "VS Pets",
+                           "Id":  "VSPets.74ced5aa-4286-436c-b92c-806b823c7e64",
+                           "Version":  "1.0.55",
+                           "Marketplace":  "MadsKristensen.VSPets",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\MadsKristensen.VSPets.vsix",
+                                                "Version":  "1.0.55",
+                                                "Targets":  [
+                                                                "[17.0,)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Better Comments VS2022",
+                           "Id":  "BetterComments.Omar Rwemi.646f2284-7979-4af0-a676-4f2d7693df8e",
+                           "Version":  "1.0.1",
+                           "Marketplace":  "OmarRwemi.BetterCommentsVS2022",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\OmarRwemi.BetterCommentsVS2022.vsix",
+                                                "Version":  "1.0.1",
+                                                "Targets":  [
+                                                                "[17.0, 18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Rainbow Braces",
+                           "Id":  "RainbowBraces.1dff1bc5-a8e4-477b-9054-2b9ec6bb88d1",
+                           "Version":  "1.0.176",
+                           "Marketplace":  "MadsKristensen.RainbowBraces",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\MadsKristensen.RainbowBraces.vsix",
+                                                "Version":  "1.0.176",
+                                                "Targets":  [
+                                                                "[17.0, 19.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Bookmark Studio",
+                           "Id":  "BookmarkStudio.7ed28d42-37b3-4773-8a6e-e9ca6403a0fc",
+                           "Version":  "1.0.99",
+                           "Marketplace":  "MadsKristensen.BookmarkStudio",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\MadsKristensen.BookmarkStudio.vsix",
+                                                "Version":  "1.0.99",
+                                                "Targets":  [
+                                                                "[17.0, 18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "ILSpy 2022",
+                           "Id":  "ebf12ca7-a1fd-4aee-a894-4a0c5682fc2f",
+                           "Version":  "11.2.0.10050",
+                           "Marketplace":  "SharpDevelopTeam.ILSpy2022",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\SharpDevelopTeam.ILSpy2022.vsix",
+                                                "Version":  "11.2.0.10050",
+                                                "Targets":  [
+                                                                "[17.0, 18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor",
+                                                                      "Microsoft.VisualStudio.Component.Roslyn.LanguageServices"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Material Folder Icons",
+                           "Id":  "MaterialFolderIconsVS.VisualStudio",
+                           "Version":  "1.0.12",
+                           "Marketplace":  "VixTruong.MaterialFolderIcons",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\VixTruong.MaterialFolderIcons.vsix",
+                                                "Version":  "1.0.12",
+                                                "Targets":  [
+                                                                "[17.14,)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "SQLite and SQL Server Compact Toolbox",
+                           "Id":  "41521019-e4c7-480c-8ea8-fc4a2c6f50aa",
+                           "Version":  "4.9.65",
+                           "Marketplace":  "ErikEJ.SQLServerCompactSQLiteToolbox",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\ErikEJ.SQLServerCompactSQLiteToolbox.vsix",
+                                                "Version":  "4.9.65",
+                                                "Targets":  [
+                                                                "[17.0,19.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor",
+                                                                      "Microsoft.VisualStudio.Component.VisualStudioData",
+                                                                      "Microsoft.VisualStudio.Component.ManagedDesktop.Prerequisites"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Npgsql PostgreSQL Integration",
+                           "Id":  "Npgsql.VSIX.07074491-d0c6-4138-9d44-ea3f8920e84b",
+                           "Version":  "4.1.15",
+                           "Marketplace":  "RojanskyS.NpgsqlPostgreSQLIntegration",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\RojanskyS.NpgsqlPostgreSQLIntegration.vsix",
+                                                "Version":  "4.1.15",
+                                                "Targets":  [
+                                                                "[15.0,17.0)",
+                                                                "[17.0,18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "Discord Rich Presence 2022",
+                           "Id":  "VisualStudioDiscordRPC.Dev17.d4a3981d-7790-4946-b044-18e7c2f22af7",
+                           "Version":  "1.7.8",
+                           "Marketplace":  "Ryavel.vsdrp2022",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\Ryavel.vsdrp2022.vsix",
+                                                "Version":  "1.7.8",
+                                                "Targets":  [
+                                                                "[17.4, 18.0)",
+                                                                "[17.4,18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "Name":  "VSColorOutput64",
+                           "Id":  "65dd734b-180a-4c67-b245-56de889637e1",
+                           "Version":  "2023.4",
+                           "Marketplace":  "MikeWard-AnnArbor.VSColorOutput64",
+                           "Packages":  [
+                                            {
+                                                "Vsix":  "extensions\\MikeWard-AnnArbor.VSColorOutput64.vsix",
+                                                "Version":  "2023.4",
+                                                "Targets":  [
+                                                                "[17.0,18.0)",
+                                                                "[17.4,18.0)"
+                                                            ],
+                                                "Prerequisites":  [
+                                                                      "Microsoft.VisualStudio.Component.CoreEditor"
+                                                                  ]
+                                            }
+                                        ]
+                       }
+                   ]
+}

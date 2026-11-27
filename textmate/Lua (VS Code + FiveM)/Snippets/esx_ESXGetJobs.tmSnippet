@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.GetJobs()</string>
+	<key>name</key>
+	<string>ESX.GetJobs - GetJobs</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGetJobs</string>
+	<key>uuid</key>
+	<string>2E1C92A8-D5A1-5D96-867C-623A403F6B07</string>
+</dict>
+</plist>

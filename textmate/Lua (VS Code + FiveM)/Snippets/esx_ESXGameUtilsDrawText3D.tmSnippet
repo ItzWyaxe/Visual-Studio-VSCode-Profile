@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.Utils.DrawText3D(pos, text, size, font)</string>
+	<key>name</key>
+	<string>ESX.Game.Utils.DrawText3D - DrawText3d</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameUtilsDrawText3D</string>
+	<key>uuid</key>
+	<string>4470F73F-E060-5939-889E-C6EBC5036BE5</string>
+</dict>
+</plist>

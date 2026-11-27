@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerServerEvent('QBCore:Server:OpenServer')</string>
+	<key>name</key>
+	<string>QBCore:Server:OpenServer - Open the Server(ADMIN)</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreServerOpenServer</string>
+	<key>uuid</key>
+	<string>78600586-2EFE-58DB-B658-8F9333DC1D6E</string>
+</dict>
+</plist>

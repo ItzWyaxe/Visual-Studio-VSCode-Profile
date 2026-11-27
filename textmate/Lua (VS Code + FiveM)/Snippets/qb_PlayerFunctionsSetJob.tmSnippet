@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.SetJob(${1:job}, {2:grade})</string>
+	<key>name</key>
+	<string>Player.Functions.SetJob - Set player job</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsSetJob</string>
+	<key>uuid</key>
+	<string>6312DA1E-99F7-5F05-8F1E-7EE223C32F4C</string>
+</dict>
+</plist>

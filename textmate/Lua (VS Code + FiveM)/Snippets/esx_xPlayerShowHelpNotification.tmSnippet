@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.showHelpNotification(msg, thisFrame, beep, duration)</string>
+	<key>name</key>
+	<string>xPlayer.showHelpNotification - showHelpNotification xPlayer</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerShowHelpNotification</string>
+	<key>uuid</key>
+	<string>2760D18D-C4BD-5AA4-9E97-2143E27B0775</string>
+</dict>
+</plist>

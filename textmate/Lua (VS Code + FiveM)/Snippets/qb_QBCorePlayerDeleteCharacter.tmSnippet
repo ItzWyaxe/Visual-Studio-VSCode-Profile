@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.DeleteCharacter(${1:source}, ${2:citizenid})</string>
+	<key>name</key>
+	<string>QBCore.Player.DeleteCharacter - Delete Character</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerDeleteCharacter</string>
+	<key>uuid</key>
+	<string>E78AE5B7-0D08-501B-810D-E67E91781CFB</string>
+</dict>
+</plist>

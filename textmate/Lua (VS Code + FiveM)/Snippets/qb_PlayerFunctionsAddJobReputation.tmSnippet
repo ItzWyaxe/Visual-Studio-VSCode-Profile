@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.AddJobReputation(${1:amount})</string>
+	<key>name</key>
+	<string>Player.Functions.AddJobReputation - Gives Job Reputation to Player</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsAddJobReputation</string>
+	<key>uuid</key>
+	<string>628087A7-3F7E-5646-99A5-AC07E5444B17</string>
+</dict>
+</plist>

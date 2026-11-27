@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetQBPlayers()</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetQBPlayers - Will return an array of QB Player class instances</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetQBPlayers</string>
+	<key>uuid</key>
+	<string>93D2BA58-1FF9-5265-A321-58BECAEE598B</string>
+</dict>
+</plist>

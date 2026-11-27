@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.GetCardSlot(${1:cardNumber}, ${2:cardType})</string>
+	<key>name</key>
+	<string>Player.Functions.GetCardSlot - Get Inventoryslot of creditcard</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsGetCardSlot</string>
+	<key>uuid</key>
+	<string>77553254-AAD7-5255-B60B-0F611B8FA7D6</string>
+</dict>
+</plist>

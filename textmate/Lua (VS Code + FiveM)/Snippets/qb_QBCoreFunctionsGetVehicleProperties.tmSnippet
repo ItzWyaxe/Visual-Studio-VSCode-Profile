@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetVehicleProperties(${1:vehicle})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetVehicleProperties - Get Properties of Vehicle</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetVehicleProperties</string>
+	<key>uuid</key>
+	<string>F0801136-1CDE-5C7F-91B5-45C7B8FBC57C</string>
+</dict>
+</plist>

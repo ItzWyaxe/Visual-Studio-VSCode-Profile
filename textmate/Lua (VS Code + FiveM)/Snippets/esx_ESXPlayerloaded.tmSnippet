@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>RegisterNetEvent('esx:playerLoaded')
+AddEventHandler('esx:playerLoaded', function(playerData)
+$0
+end)</string>
+	<key>name</key>
+	<string>ESX:playerloaded - PlayerLoaded</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXPlayerloaded</string>
+	<key>uuid</key>
+	<string>DD624147-169A-5569-96EC-8435ADF2EAE7</string>
+</dict>
+</plist>

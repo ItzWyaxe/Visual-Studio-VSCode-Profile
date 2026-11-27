@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.RegisterUsableItem('bread', function(playerId)
+   local xPlayer = ESX.GetPlayerFromId(playerId)
+   xPlayer.removeInventoryItem('bread', 1)
+   xPlayer.showNotification('That was delicious.. right?')
+end)</string>
+	<key>name</key>
+	<string>ESX.RegisterUsableItem - RegisterUsableItem</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXRegisterUsableItem</string>
+	<key>uuid</key>
+	<string>237EBA37-062B-51BA-8FCF-A90CED403516</string>
+</dict>
+</plist>

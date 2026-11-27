@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.SetEntityBucket(${1:entity}, ${2:bucket})</string>
+	<key>name</key>
+	<string>QBCore.Functions.SetEntityBucket - Will set any entity into the provided bucket, for example peds / vehicles / props / etc. (Only touch if you know what you are doing)</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsSetEntityBucket</string>
+	<key>uuid</key>
+	<string>70EBE9DD-EA4C-5561-9E04-009CE1A33918</string>
+</dict>
+</plist>

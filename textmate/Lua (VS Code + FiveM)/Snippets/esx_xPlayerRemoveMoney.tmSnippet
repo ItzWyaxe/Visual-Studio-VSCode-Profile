@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.removeMoney(money)</string>
+	<key>name</key>
+	<string>xPlayer.removeMoney - removeMoney</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerRemoveMoney</string>
+	<key>uuid</key>
+	<string>0E30E812-6CA6-573E-BDE4-690D06EF29A2</string>
+</dict>
+</plist>

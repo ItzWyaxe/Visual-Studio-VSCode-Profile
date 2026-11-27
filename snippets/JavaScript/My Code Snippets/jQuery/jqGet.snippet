@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>jqGet</Title><Shortcut>jqGet</Shortcut><Description>Load data from the server using a HTTP GET request.</Description><Author>converted from VS Code</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Declarations><Literal><ID>p1</ID><ToolTip>url</ToolTip><Default>url</Default></Literal><Literal><ID>p2</ID><ToolTip>data</ToolTip><Default>data</Default></Literal><Literal><ID>p3</ID><ToolTip>dataType</ToolTip><Default>dataType</Default></Literal></Declarations><Code Language="JavaScript" Delimiter="~"><![CDATA[$.get("~p1~", ~p2~,
+	function (data, textStatus, jqXHR) {
+		~end~
+	},
+	"~p3~"
+);]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

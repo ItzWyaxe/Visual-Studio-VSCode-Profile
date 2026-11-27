@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.DoesJobExist(job, grade)</string>
+	<key>name</key>
+	<string>ESX.DoesJobExist - DoesJobExist</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXDoesJobExist</string>
+	<key>uuid</key>
+	<string>C4E632D5-063E-5EE3-AD9F-162D037FCE80</string>
+</dict>
+</plist>

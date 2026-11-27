@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.getWeight()</string>
+	<key>name</key>
+	<string>xPlayer.getWeight - getWeight</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerGetWeight</string>
+	<key>uuid</key>
+	<string>B3D3C88C-B8FD-57F1-8352-18750689E2C2</string>
+</dict>
+</plist>

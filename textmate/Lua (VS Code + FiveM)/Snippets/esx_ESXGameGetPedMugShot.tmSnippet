@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>local shot, shotStr = ESX.Game.GetPedMugShot(ped)</string>
+	<key>name</key>
+	<string>ESX.Game.GetPedMugShot - GetPedMugShot</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameGetPedMugShot</string>
+	<key>uuid</key>
+	<string>44E2C469-34B6-56A8-9A7C-DEEAB43538B2</string>
+</dict>
+</plist>

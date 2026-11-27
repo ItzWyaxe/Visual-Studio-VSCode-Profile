@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.canSwapItem(firstItem, firstItemCount, testItem, testItemCount)</string>
+	<key>name</key>
+	<string>xPlayer.canSwapItem - canSwapItem</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerCanSwapItem</string>
+	<key>uuid</key>
+	<string>5BB9D849-2C1A-5FCB-8B50-25296EC4EA29</string>
+</dict>
+</plist>

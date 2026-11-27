@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBShared.ChangeVehicleExtra(${1:vehicle}, ${2:extra}, ${3:enable})</string>
+	<key>name</key>
+	<string>QBShared.ChangeVehicleExtra - Change something from the Extra Option on the Vehicle</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBSharedChangeVehicleExtra</string>
+	<key>uuid</key>
+	<string>370A921A-6E12-55BE-9AF1-56A263F81602</string>
+</dict>
+</plist>

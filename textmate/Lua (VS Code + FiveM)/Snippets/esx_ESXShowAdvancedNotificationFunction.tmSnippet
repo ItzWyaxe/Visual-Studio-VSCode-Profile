@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.ShowAdvancedNotification(sender, subject, msg, textureDict, iconType, flash, saveToBrief, hudColorIndex)</string>
+	<key>name</key>
+	<string>ESX:showAdvancedNotification function - AdvancedNotification2</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXShowAdvancedNotificationFunction</string>
+	<key>uuid</key>
+	<string>52E46811-94BD-5D1C-92E1-9831F86CB1A8</string>
+</dict>
+</plist>

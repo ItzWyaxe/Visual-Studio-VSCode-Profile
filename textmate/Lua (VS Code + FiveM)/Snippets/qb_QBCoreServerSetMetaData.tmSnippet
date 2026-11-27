@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerServerEvent('QBCore:Server:SetMetaData', ${1:meta}, ${2:data})</string>
+	<key>name</key>
+	<string>QBCore:Server:SetMetaData - Set Metadata on the Player</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreServerSetMetaData</string>
+	<key>uuid</key>
+	<string>03D277CB-BAAD-56E7-B332-9C883DF6FF68</string>
+</dict>
+</plist>

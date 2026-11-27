@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.ClearInventory()</string>
+	<key>name</key>
+	<string>Player.Functions.ClearInventory - Clear Player Inventory</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsClearInventory</string>
+	<key>uuid</key>
+	<string>2C45406D-3E21-5B52-9E10-DD50F54F7661</string>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.RegisterCommand({'clear', 'cls'}, 'user', function(xPlayer, args, showError)
+    xPlayer.triggerEvent('chat:clear')
+end, false, {help = _U('command_clear')})</string>
+	<key>name</key>
+	<string>ESX.RegisterCommand - RegisterCommand</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXRegisterCommand</string>
+	<key>uuid</key>
+	<string>D09298E7-8401-5F6C-8922-790CC72D73E9</string>
+</dict>
+</plist>

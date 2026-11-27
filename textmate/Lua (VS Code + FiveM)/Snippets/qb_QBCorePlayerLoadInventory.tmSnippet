@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.LoadInventory(${1:PlayerData})</string>
+	<key>name</key>
+	<string>QBCore.Player.LoadInventory - Load Inventory</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerLoadInventory</string>
+	<key>uuid</key>
+	<string>52FA7311-CED8-53EB-9679-251DDA8B7D69</string>
+</dict>
+</plist>

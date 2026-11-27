@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserSettings>
+  <ApplicationIdentity version="18.0"/>
+  <Category name="Environment_Group" RegisteredName="Environment_Group">
+    <Category name="Environment_FontsAndColors" Category="{1EDA5DD4-927A-43a7-810E-7FD247D0DA1D}" Package="{DA9FB551-C724-11d0-AE1F-00A0C90FFFC3}" RegisteredName="Environment_FontsAndColors" PackageName="Visual Studio Environment Package">
+      <PropertyValue name="Version">2</PropertyValue>
+      <FontsAndColors Version="2.0">
+        <Categories>
+          <Category GUID="{A27B4E24-A735-4D1D-B8E7-9716E1E3D8E0}" FontName="Consolas" FontSize="11" CharSet="1" FontIsDefault="No">
+            <Items>
+              <Item Name="Comment - Important" Foreground="0x00002DFF" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Comment - Question" Foreground="0x00DB9834" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Comment - Task" Foreground="0x00008CFF" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Comment - Crossed" Foreground="0x00474747" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 1" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 2" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 3" Foreground="0x00C2B656" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 4" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 5" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 6" Foreground="0x00C2B656" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 7" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 8" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Rainbow Brace level 9" Foreground="0x00C2B656" Background="0x02000000" BoldFont="No"/>
+              <Item Name="SelectionTodoHighlighterTodo" Foreground="0x00008CFF" Background="0x00122A3D" BoldFont="No"/>
+              <Item Name="SelectionTodoHighlighterTodoMargin" Foreground="0x00008CFF" Background="0x00008CFF" BoldFont="No"/>
+              <Item Name="SelectionTodoHighlighterOccurrence" Foreground="0x00DDDDDD" Background="0x0032555E" BoldFont="No"/>
+              <Item Name="SelectionTodoHighlighterOccurrenceMargin" Foreground="0x00A0A0A0" Background="0x00A0A0A0" BoldFont="No"/>
+              <Item Name="CommentPrefix.Alert" Foreground="0x00002DFF" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentPrefix.Query" Foreground="0x00DB9834" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentPrefix.Important" Foreground="0x0079C398" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentPrefix.Strikethrough" Foreground="0x00474747" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentPrefix.Disabled" Foreground="0x008E847F" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentPrefix.Quote" Foreground="0x008E847F" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentTag.TODO" Foreground="0x00008CFF" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentTag.BUG" Foreground="0x00002DFF" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentTag.HACK" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentTag.FIXME" Foreground="0x009262F0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CommentTag.Custom" Foreground="0x007BC0E5" Background="0x02000000" BoldFont="No"/>
+              <Item Name="SelectionTodoHighlighterSelection" Foreground="0x0055453D" Background="0x0055453D" BoldFont="No"/>
+              <Item Name="Caret (Primary)" Foreground="0x00FF8B52" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Caret (Secondary)" Foreground="0x00FF8B52" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Brace Matching (Rectangle)" Foreground="0x006B5A51" Background="0x006B5A51" BoldFont="No"/>
+              <Item Name="MarkerFormatDefinition/FindHighlight" Foreground="0x004A4440" Background="0x004A4440" BoldFont="No"/>
+              <Item Name="Selected Line Number" Foreground="0x00BFB2AB" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CurrentLineActiveFormat" Foreground="0x003C312C" Background="0x008B6A5F" BoldFont="No"/>
+              <Item Name="syntax error" Foreground="0x003840C2" Background="0x02000000" BoldFont="No"/>
+              <Item Name="compiler error" Foreground="0x003840C2" Background="0x02000000" BoldFont="No"/>
+              <Item Name="compiler warning" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Code Snippet Field" Foreground="0x00BFB2AB" Background="0x0045413E" BoldFont="No"/>
+              <Item Name="Code Snippet Field (Selected)" Foreground="0x00BFB2AB" Background="0x0045413E" BoldFont="No"/>
+              <Item Name="Keyword" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="keyword - control" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Preprocessor Keyword" Foreground="0x00DD78C6" Background="0x02000000" BoldFont="No"/>
+              <Item Name="String" Foreground="0x0079C398" Background="0x02000000" BoldFont="No"/>
+              <Item Name="string - verbatim" Foreground="0x0079C398" Background="0x02000000" BoldFont="No"/>
+              <Item Name="string - escape character" Foreground="0x00C2B656" Background="0x02000000" BoldFont="No"/>
+              <Item Name="Identifier" Foreground="0x00756CE0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="local name" Foreground="0x00756CE0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="field name" Foreground="0x00756CE0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="property name" Foreground="0x00756CE0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="event name" Foreground="0x00756CE0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="enum member name" Foreground="0x00C2B656" Background="0x02000000" BoldFont="No"/>
+              <Item Name="constant name" Foreground="0x007BC0E5" Background="0x02000000" BoldFont="No"/>
+              <Item Name="label name" Foreground="0x007BC0E5" Background="0x02000000" BoldFont="No"/>
+              <Item Name="record class name" Foreground="0x007BC0E5" Background="0x02000000" BoldFont="No"/>
+              <Item Name="record struct name" Foreground="0x007BC0E5" Background="0x02000000" BoldFont="No"/>
+              <Item Name="module name" Foreground="0x007BC0E5" Background="0x02000000" BoldFont="No"/>
+              <Item Name="extension method name" Foreground="0x00EFAF61" Background="0x02000000" BoldFont="No"/>
+              <Item Name="operator - overloaded" Foreground="0x00EFAF61" Background="0x02000000" BoldFont="No"/>
+              <Item Name="xml doc comment - name" Foreground="0x008E847F" Background="0x02000000" BoldFont="No"/>
+              <Item Name="xml doc comment - attribute name" Foreground="0x008E847F" Background="0x02000000" BoldFont="No"/>
+              <Item Name="xml doc comment - attribute value" Foreground="0x008E847F" Background="0x02000000" BoldFont="No"/>
+              <Item Name="HTML Element Name" Foreground="0x00756CE0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="HTML Attribute Value" Foreground="0x0079C398" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CSS Selector" Foreground="0x00756CE0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="CSS Property Name" Foreground="0x00BFB2AB" Background="0x02000000" BoldFont="No"/>
+              <Item Name="json - property name" Foreground="0x00756CE0" Background="0x02000000" BoldFont="No"/>
+              <Item Name="json - string" Foreground="0x0079C398" Background="0x02000000" BoldFont="No"/>
+              <Item Name="json - number" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="json - keyword" Foreground="0x00669AD1" Background="0x02000000" BoldFont="No"/>
+              <Item Name="json - comment" Foreground="0x008E847F" Background="0x02000000" BoldFont="No"/>
+              <Item Name="StickyScroll Background" Foreground="0x00BFB2AB" Background="0x002E2723" BoldFont="No"/>
+              <Item Name="StickyScrollLineHighlightFormat" Foreground="0x00BFB2AB" Background="0x003A312C" BoldFont="No"/>
+            </Items>
+          </Category>
+        </Categories>
+      </FontsAndColors>
+    </Category>
+    <Category name="Environment_KeyBindings" Category="{F09035F1-80D2-4312-8EC4-4D354A4BCB4C}" Package="{DA9FB551-C724-11d0-AE1F-00A0C90FFFC3}" RegisteredName="Environment_KeyBindings" PackageName="Visual Studio Environment Package">
+      <Version>18.0.0.0</Version>
+      <KeyboardShortcuts>
+        <ShortcutsScheme>Visual Studio Code</ShortcutsScheme>
+        <UserShortcuts>
+          <Shortcut Command="Edit.ToggleWordWrap" Scope="Text Editor">Shift+Alt+Z</Shortcut>
+          <RemoveShortcut Command="Edit.ToggleWordWrap" Scope="Text Editor">Alt+Z</RemoveShortcut>
+          <Shortcut Command="Edit.ToggleBookmark" Scope="Text Editor">Ctrl+Alt+K</Shortcut>
+          <Shortcut Command="Edit.NextBookmark" Scope="Text Editor">Ctrl+Alt+L</Shortcut>
+          <Shortcut Command="Edit.PreviousBookmark" Scope="Text Editor">Ctrl+Alt+J</Shortcut>
+        <Shortcut Command="View.Terminal" Scope="Global">Ctrl+ö</Shortcut><Shortcut Command="View.Terminal" Scope="Global">Ctrl+0</Shortcut></UserShortcuts>
+      </KeyboardShortcuts>
+    </Category>
+  </Category>
+</UserSettings>

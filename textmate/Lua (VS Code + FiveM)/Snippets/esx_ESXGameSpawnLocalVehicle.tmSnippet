@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.SpawnLocalVehicle(model/hash, pos, heading, cb)</string>
+	<key>name</key>
+	<string>ESX.Game.SpawnLocalVehicle - SpawnLocalVehicle</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameSpawnLocalVehicle</string>
+	<key>uuid</key>
+	<string>9278D0A1-6CAD-5AB0-8E7E-924E21033FB5</string>
+</dict>
+</plist>

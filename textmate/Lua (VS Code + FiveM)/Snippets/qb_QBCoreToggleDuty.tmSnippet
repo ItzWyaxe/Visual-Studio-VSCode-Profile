@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerServerEvent('QBCore:ToggleDuty')</string>
+	<key>name</key>
+	<string>QBCore:ToggleDuty - Toggle Player Duty</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreToggleDuty</string>
+	<key>uuid</key>
+	<string>6E3E0D20-5FE9-5C06-AFB5-3C28A7CBB4A4</string>
+</dict>
+</plist>

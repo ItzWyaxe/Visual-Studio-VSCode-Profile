@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>jqGetJson</Title><Shortcut>jqGetJson</Shortcut><Description>Load JSON-encoded data from the server using a GET HTTP request.</Description><Author>converted from VS Code</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Declarations><Literal><ID>p1</ID><ToolTip>url</ToolTip><Default>url</Default></Literal><Literal><ID>p2</ID><ToolTip>data</ToolTip><Default>data</Default></Literal></Declarations><Code Language="JavaScript" Delimiter="~"><![CDATA[$.getJSON("~p1~", ~p2~,
+	function (data, textStatus, jqXHR) {
+		~end~
+	}
+);]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

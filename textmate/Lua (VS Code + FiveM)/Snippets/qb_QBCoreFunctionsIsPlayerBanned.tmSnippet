@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.IsPlayerBanned(${1:source})</string>
+	<key>name</key>
+	<string>QBCore.Functions.IsPlayerBanned - Is player banned?</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsIsPlayerBanned</string>
+	<key>uuid</key>
+	<string>42E618B8-2C61-5270-B8AE-B50F7A9948EE</string>
+</dict>
+</plist>

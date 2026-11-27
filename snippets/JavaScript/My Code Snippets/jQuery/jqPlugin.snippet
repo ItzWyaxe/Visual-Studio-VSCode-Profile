@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>jqPlugin</Title><Shortcut>jqPlugin</Shortcut><Description>Plugin template.</Description><Author>converted from VS Code</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Declarations><Literal><ID>p1</ID><ToolTip>pluginName</ToolTip><Default>pluginName</Default></Literal></Declarations><Code Language="JavaScript" Delimiter="~"><![CDATA[(function ($) {
+	jQuery.fn.~p1~ = function (settings) {
+		var config = {'foo': 'bar'};
+ 
+		if (settings) jQuery.extend(config, settings);
+ 
+		this.each(function () {
+			~end~
+		});
+ 
+		return this;
+	};
+})(jQuery);]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

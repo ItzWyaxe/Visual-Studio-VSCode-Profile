@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.GetClosestVehicle(pos, filter)</string>
+	<key>name</key>
+	<string>ESX.Game.GetClosestVehicle - GetClosestVehicle</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameGetClosestVehicle</string>
+	<key>uuid</key>
+	<string>05ED4D8A-FCB8-5E04-9660-AF2D00ABE168</string>
+</dict>
+</plist>

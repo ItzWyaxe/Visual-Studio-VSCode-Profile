@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.Teleport(entity, pos, cb)</string>
+	<key>name</key>
+	<string>ESX.Game.Teleport - teleport</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameTeleport</string>
+	<key>uuid</key>
+	<string>1E162746-5CE0-50F4-AC8B-0434E21A8C8A</string>
+</dict>
+</plist>

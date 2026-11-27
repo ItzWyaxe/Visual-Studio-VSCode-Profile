@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.ClearTimeout(id)</string>
+	<key>name</key>
+	<string>ESX.ClearTimeout - ClearTimeout</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXClearTimeout</string>
+	<key>uuid</key>
+	<string>08819531-69B3-5910-A9B0-27A951E6AF7A</string>
+</dict>
+</plist>

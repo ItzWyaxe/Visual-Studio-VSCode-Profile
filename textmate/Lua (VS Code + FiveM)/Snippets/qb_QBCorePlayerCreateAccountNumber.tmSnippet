@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.CreateAccountNumber()</string>
+	<key>name</key>
+	<string>QBCore.Player.CreateAccountNumber - Create Bank Account Number</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerCreateAccountNumber</string>
+	<key>uuid</key>
+	<string>6F233C03-01B4-5D1C-B564-B91DFA39D5AA</string>
+</dict>
+</plist>

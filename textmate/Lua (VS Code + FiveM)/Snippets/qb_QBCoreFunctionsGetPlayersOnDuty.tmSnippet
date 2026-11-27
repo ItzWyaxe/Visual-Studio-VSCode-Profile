@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetPlayersOnDuty(${1:job})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetPlayersOnDuty - Gets a list of all on duty players of a specified job and the number</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetPlayersOnDuty</string>
+	<key>uuid</key>
+	<string>9454A359-FEA6-5C41-A319-A7B61A45FDD5</string>
+</dict>
+</plist>

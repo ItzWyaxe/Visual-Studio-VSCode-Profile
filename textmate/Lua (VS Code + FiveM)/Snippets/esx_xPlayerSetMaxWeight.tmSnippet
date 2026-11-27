@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.setMaxWeight(newWeight)</string>
+	<key>name</key>
+	<string>xPlayer.setMaxWeight - setMaxWeight</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerSetMaxWeight</string>
+	<key>uuid</key>
+	<string>EE5D10C3-FD71-53A4-9BE4-CFAC83AB2FE1</string>
+</dict>
+</plist>

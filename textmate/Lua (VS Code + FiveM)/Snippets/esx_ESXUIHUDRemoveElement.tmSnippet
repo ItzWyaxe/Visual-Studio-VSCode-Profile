@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.UI.HUD.RemoveElement(name)</string>
+	<key>name</key>
+	<string>ESX.UI.HUD.RemoveElement - RemoveElement</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXUIHUDRemoveElement</string>
+	<key>uuid</key>
+	<string>B55F2CA5-9643-597B-955E-937F4AC1A47D</string>
+</dict>
+</plist>

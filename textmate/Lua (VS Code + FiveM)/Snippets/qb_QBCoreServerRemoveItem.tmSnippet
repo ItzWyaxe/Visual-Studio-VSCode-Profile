@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerServerEvent('QBCore:Server:RemoveItem', ${1:item}, ${2:amount}, ${3:slot})</string>
+	<key>name</key>
+	<string>QBCore:Server:RemoveItem - Remove Item from Player Inventory</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreServerRemoveItem</string>
+	<key>uuid</key>
+	<string>93A4B194-74FB-599F-9082-05B4291F6738</string>
+</dict>
+</plist>

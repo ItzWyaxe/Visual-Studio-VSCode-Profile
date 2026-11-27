@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Scaleform.ShowFreemodeMessage(title, msg, sec)</string>
+	<key>name</key>
+	<string>ESX.Scaleform.ShowFreemodeMessage - ShowFreemodeMessage</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXScaleformShowFreemodeMessage</string>
+	<key>uuid</key>
+	<string>6FB01CB2-E475-5C7B-89F8-98D372CBDC49</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.AttachProp(ped, model, boneId, x, y, z, xR, yR, zR, vertex)</string>
+	<key>name</key>
+	<string>QBCore.Functions.AttachProp - Attach Prop to Ped</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsAttachProp</string>
+	<key>uuid</key>
+	<string>57790D8B-80B9-522D-80AD-A18A23487079</string>
+</dict>
+</plist>

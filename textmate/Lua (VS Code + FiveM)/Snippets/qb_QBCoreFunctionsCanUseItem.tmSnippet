@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.CanUseItem(${1:itemName})</string>
+	<key>name</key>
+	<string>QBCore.Functions.CanUseItem - Returns if the item can be used.</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsCanUseItem</string>
+	<key>uuid</key>
+	<string>2C45998E-7E8A-5B66-9C6D-4B2BB0DDF3B8</string>
+</dict>
+</plist>

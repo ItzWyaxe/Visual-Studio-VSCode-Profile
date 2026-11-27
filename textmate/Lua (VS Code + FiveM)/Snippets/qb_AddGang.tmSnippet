@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>exports['qb-core']:AddGang(${1:gangName}, ${2:gangInfo})</string>
+	<key>name</key>
+	<string>AddGang - Create a Gang</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>AddGang</string>
+	<key>uuid</key>
+	<string>4F41F0EA-6283-562C-B376-CDACD6199B1F</string>
+</dict>
+</plist>

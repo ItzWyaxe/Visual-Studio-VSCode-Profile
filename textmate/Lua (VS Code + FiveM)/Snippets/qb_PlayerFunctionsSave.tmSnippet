@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.Save()</string>
+	<key>name</key>
+	<string>Player.Functions.Save - Save Player</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsSave</string>
+	<key>uuid</key>
+	<string>A914F7E9-2A25-51FE-AAE2-EA7DF8366527</string>
+</dict>
+</plist>

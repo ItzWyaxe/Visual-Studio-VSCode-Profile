@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>AddEventHandler('QBCore:Command:SpawnVehicle', function()
+
+end</string>
+	<key>name</key>
+	<string>QBCore:Command:SpawnVehicle - AddEventHandler on Spawn Vehicle command ran</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreCommandSpawnVehicle</string>
+	<key>uuid</key>
+	<string>D4F7A550-58A7-5B16-986A-5BAC76288D68</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.SetGang(${1:gang}, {2:grade})</string>
+	<key>name</key>
+	<string>Player.Functions.SetGang - Set player gang</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsSetGang</string>
+	<key>uuid</key>
+	<string>C0DC36F0-39E3-5A6B-9C66-64286BD42ADB</string>
+</dict>
+</plist>

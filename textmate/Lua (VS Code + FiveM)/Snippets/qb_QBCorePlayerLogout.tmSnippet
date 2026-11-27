@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.Logout(${1:source})</string>
+	<key>name</key>
+	<string>QBCore.Player.Logout - Log Out Player</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerLogout</string>
+	<key>uuid</key>
+	<string>986AE3C9-C957-5824-8CD1-FC1B7F6034B1</string>
+</dict>
+</plist>

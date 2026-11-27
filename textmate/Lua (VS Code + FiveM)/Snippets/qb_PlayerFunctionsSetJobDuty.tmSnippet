@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.SetJobDuty(${1:onDuty})</string>
+	<key>name</key>
+	<string>Player.Functions.SetJobDuty - Set player duty status</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsSetJobDuty</string>
+	<key>uuid</key>
+	<string>C63A360A-02B8-5D20-838F-6BE55839916E</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Scaleform.ShowPopupWarning(title, msg, bottom, sec)</string>
+	<key>name</key>
+	<string>ESX.Scaleform.ShowPopupWarning - ShowPopupWarning</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXScaleformShowPopupWarning</string>
+	<key>uuid</key>
+	<string>F0F64EF2-A319-527C-8915-F21570B47A68</string>
+</dict>
+</plist>

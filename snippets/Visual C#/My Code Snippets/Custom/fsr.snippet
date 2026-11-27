@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>Fájl soronkénti feldolgozása</Title><Shortcut>fsr</Shortcut><Description>Soronként beolvas egy fájlt, és minden sort feldarabol.</Description><Author>Saját snippet</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Imports><Import><Namespace>System.IO</Namespace></Import></Imports><Declarations><Literal><ID>p1</ID><ToolTip>Reader</ToolTip><Default>Reader</Default></Literal><Literal><ID>p2</ID><ToolTip>adatok.txt</ToolTip><Default>adatok.txt</Default></Literal><Literal><ID>p3</ID><ToolTip>Parts</ToolTip><Default>Parts</Default></Literal><Literal><ID>p4</ID><ToolTip>;</ToolTip><Default>;</Default></Literal></Declarations><Code Language="CSharp" Delimiter="~"><![CDATA[using (StreamReader ~p1~ = new StreamReader("~p2~"))
+{
+	while (!~p1~.EndOfStream)
+	{
+		string Line = ~p1~.ReadLine() ?? "";
+		string[] ~p3~ = Line.Split('~p4~');
+		~end~
+	}
+}]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

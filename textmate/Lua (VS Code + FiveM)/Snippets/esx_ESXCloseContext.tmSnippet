@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.CloseContext()</string>
+	<key>name</key>
+	<string>ESX.CloseContext() - ContextMenuClose</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXCloseContext</string>
+	<key>uuid</key>
+	<string>F93B1905-FA48-5ADD-83E7-CB4A0FEA046B</string>
+</dict>
+</plist>

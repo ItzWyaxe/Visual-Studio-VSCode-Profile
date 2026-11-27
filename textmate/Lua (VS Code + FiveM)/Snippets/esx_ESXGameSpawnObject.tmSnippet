@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.SpawnObject(model/hash, pos, cb)</string>
+	<key>name</key>
+	<string>ESX.Game.SpawnObject - SpawnObject</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameSpawnObject</string>
+	<key>uuid</key>
+	<string>5FBEEE8F-A717-557C-A414-1A288946E3B6</string>
+</dict>
+</plist>

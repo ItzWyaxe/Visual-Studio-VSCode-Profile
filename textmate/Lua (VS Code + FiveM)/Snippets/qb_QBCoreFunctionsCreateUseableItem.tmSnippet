@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.CreateUseableItem(${1:itemName}, function(source, item)
+    local src = source
+    local Player = QBCore.Functions.GetPlayer(src)
+    if Player.Functions.GetItemByName(item.name) then
+        
+    end
+end)</string>
+	<key>name</key>
+	<string>QBCore.Functions.CreateUseableItem - Create a Useable Item</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsCreateUseableItem</string>
+	<key>uuid</key>
+	<string>061A3A4F-F2A6-5C57-B068-CB353989536D</string>
+</dict>
+</plist>

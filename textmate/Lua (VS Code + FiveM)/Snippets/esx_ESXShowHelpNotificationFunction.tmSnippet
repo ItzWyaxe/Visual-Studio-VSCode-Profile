@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.ShowHelpNotification('Hit ~INPUT_CONTEXT~ to do shit!')</string>
+	<key>name</key>
+	<string>ESX:showHelpNotification function - ShowHelpNotification2</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXShowHelpNotificationFunction</string>
+	<key>uuid</key>
+	<string>86C6B769-1548-5997-86B4-69632FF54814</string>
+</dict>
+</plist>

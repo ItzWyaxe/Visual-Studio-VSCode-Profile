@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.TriggerCallback('QBCore:HasItem', function(result)
+                
+end, ${1:item})</string>
+	<key>name</key>
+	<string>QBCore:HasItem - Does the player have that item?</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreHasItem</string>
+	<key>uuid</key>
+	<string>7EE2C49F-BD8D-5BD7-8878-87588704BC67</string>
+</dict>
+</plist>

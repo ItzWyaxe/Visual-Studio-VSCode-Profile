@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.GetWeaponList</string>
+	<key>name</key>
+	<string>ESX.GetWeaponList - GetWeaponList</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGetWeaponList</string>
+	<key>uuid</key>
+	<string>FD993DBB-0103-5A3A-84C8-3A1A7D5D6BB5</string>
+</dict>
+</plist>

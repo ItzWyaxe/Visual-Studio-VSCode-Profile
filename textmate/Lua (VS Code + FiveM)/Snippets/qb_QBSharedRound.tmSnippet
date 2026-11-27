@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBShared.Round(${1:value}, ${2:numDecimalPlaces})</string>
+	<key>name</key>
+	<string>QBShared.Round - Round up a Number to decimal places</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBSharedRound</string>
+	<key>uuid</key>
+	<string>DCCC021E-3084-5CFA-A246-C1F382AB4E42</string>
+</dict>
+</plist>

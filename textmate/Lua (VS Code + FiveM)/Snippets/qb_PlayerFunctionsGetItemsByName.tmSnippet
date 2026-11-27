@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.GetItemsByName(${1:item})</string>
+	<key>name</key>
+	<string>Player.Functions.GetItemsByName - Get items info</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsGetItemsByName</string>
+	<key>uuid</key>
+	<string>5AE07962-6A47-58BE-BB46-FED6B099EBBD</string>
+</dict>
+</plist>

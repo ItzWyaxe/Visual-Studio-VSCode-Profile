@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.StartParticleOnEntity(dict, ptName, looped, entity, bone, offset, rot, scale, alpha, color, evolution, duration)</string>
+	<key>name</key>
+	<string>QBCore.Functions.StartParticleOnEntity - Create particles on Entity</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsStartParticleOnEntity</string>
+	<key>uuid</key>
+	<string>124F0944-FFE3-5650-B0E5-6A3559786226</string>
+</dict>
+</plist>

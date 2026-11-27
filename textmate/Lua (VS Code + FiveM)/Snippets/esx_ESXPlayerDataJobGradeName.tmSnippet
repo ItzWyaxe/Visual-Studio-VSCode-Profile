@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.PlayerData.job.grade_name</string>
+	<key>name</key>
+	<string>ESX.PlayerData.job.grade_name - PlayerDataJobGrade</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXPlayerDataJobGradeName</string>
+	<key>uuid</key>
+	<string>3979D28E-8B1B-5CC4-94EF-6FF47C1F4096</string>
+</dict>
+</plist>

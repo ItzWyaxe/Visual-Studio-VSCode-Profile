@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.GetRandomString(length)</string>
+	<key>name</key>
+	<string>ESX.GetRandomString - GetRandomString</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGetRandomString</string>
+	<key>uuid</key>
+	<string>990F804E-2589-5DF9-B57D-60DD957BA475</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBShared.RandomInt(${1:length})</string>
+	<key>name</key>
+	<string>QBShared.RandomInt - Get a Random Integer with the max lenght</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBSharedRandomInt</string>
+	<key>uuid</key>
+	<string>205219F9-CD72-5A4D-9660-EC8569C692EF</string>
+</dict>
+</plist>

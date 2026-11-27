@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>Sorok kiírása fájlba</Title><Shortcut>fwa</Shortcut><Description>Egy tömb vagy lista elemeit soronként fájlba írja.</Description><Author>Saját snippet</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Imports><Import><Namespace>System.IO</Namespace></Import></Imports><Declarations><Literal><ID>p1</ID><ToolTip>ki.txt</ToolTip><Default>ki.txt</Default></Literal><Literal><ID>p2</ID><ToolTip>Lines</ToolTip><Default>Lines</Default></Literal></Declarations><Code Language="CSharp" Delimiter="~"><![CDATA[File.WriteAllLines("~p1~", ~p2~);~end~]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

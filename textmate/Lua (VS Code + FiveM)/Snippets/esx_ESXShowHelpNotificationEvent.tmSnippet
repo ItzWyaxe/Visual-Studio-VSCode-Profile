@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerClientEvent('esx:showHelpNotification', source, 'Hit ~INPUT_CONTEXT~ to do shit!')</string>
+	<key>name</key>
+	<string>ESX:showHelpNotification event - showHelpNotification</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXShowHelpNotificationEvent</string>
+	<key>uuid</key>
+	<string>77581CB1-AF12-59E2-94FA-E158B97B2860</string>
+</dict>
+</plist>

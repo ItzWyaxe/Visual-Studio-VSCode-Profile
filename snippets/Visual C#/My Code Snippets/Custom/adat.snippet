@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header><Title>Adatosztály fájlsor feldolgozásával</Title><Shortcut>adat</Shortcut><Description>Adatosztályt hoz létre, amelynek konstruktora egy fájlsort dolgoz fel.</Description><Author>Saját snippet</Author><SnippetTypes><SnippetType>Expansion</SnippetType></SnippetTypes></Header>
+    <Snippet><Declarations><Literal><ID>p1</ID><ToolTip>Data</ToolTip><Default>Data</Default></Literal><Literal><ID>p2</ID><ToolTip>string</ToolTip><Default>string</Default></Literal><Literal><ID>p3</ID><ToolTip>Name</ToolTip><Default>Name</Default></Literal><Literal><ID>p4</ID><ToolTip>;</ToolTip><Default>;</Default></Literal></Declarations><Code Language="CSharp" Delimiter="~"><![CDATA[class ~p1~
+{
+	public ~p2~ ~p3~ { get; set; }
+
+	public ~p1~(string Line)
+	{
+		string[] Parts = Line.Split('~p4~');
+		~p3~ = Parts[0];~end~
+	}
+}]]></Code></Snippet>
+  </CodeSnippet>
+</CodeSnippets>

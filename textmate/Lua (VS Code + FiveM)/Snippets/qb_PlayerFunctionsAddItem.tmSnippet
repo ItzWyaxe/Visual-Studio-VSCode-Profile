@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.AddItem(${1:item}, ${2:amount}, ${3:slot}, ${4:info})</string>
+	<key>name</key>
+	<string>Player.Functions.AddItem - Give Player item</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsAddItem</string>
+	<key>uuid</key>
+	<string>FBD87249-E11B-5C2C-AC7A-548F0FB54F77</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.StartParticleAtCoord(dict, ptName, looped, coords, rot, scale, alpha, color, duration)</string>
+	<key>name</key>
+	<string>QBCore.Functions.StartParticleAtCoord - Create particles at coordinates</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsStartParticleAtCoord</string>
+	<key>uuid</key>
+	<string>4F1CCF8F-BF41-5FDC-B76E-0F6A396A39F4</string>
+</dict>
+</plist>

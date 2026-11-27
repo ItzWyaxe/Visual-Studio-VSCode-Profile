@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>exports['qb-core']:KeyPressed()</string>
+	<key>name</key>
+	<string>KeyPressed - Keypressed Function</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>KeyPressed</string>
+	<key>uuid</key>
+	<string>02825A65-4AA0-5E45-BA80-7898C772D10F</string>
+</dict>
+</plist>

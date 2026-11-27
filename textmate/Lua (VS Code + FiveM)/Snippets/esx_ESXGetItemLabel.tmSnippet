@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.GetItemLabel(item)</string>
+	<key>name</key>
+	<string>ESX.GetItemLabel - GetItemLabel</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGetItemLabel</string>
+	<key>uuid</key>
+	<string>9D3AD8AC-5BA5-5EE2-9089-A5F65E97395F</string>
+</dict>
+</plist>

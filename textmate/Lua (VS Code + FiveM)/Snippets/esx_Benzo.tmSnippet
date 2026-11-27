@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Benzo on top yeah?</string>
+	<key>name</key>
+	<string>Benzo - Benzo</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>Benzo</string>
+	<key>uuid</key>
+	<string>68A733B3-9B18-50DE-A144-170111932366</string>
+</dict>
+</plist>

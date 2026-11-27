@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.GetClosestPlayer(pos)</string>
+	<key>name</key>
+	<string>ESX.Game.GetClosestPlayer - GetClosestPlayer</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameGetClosestPlayer</string>
+	<key>uuid</key>
+	<string>0899FF07-FA8E-57A8-AF79-878F6B9E32C8</string>
+</dict>
+</plist>

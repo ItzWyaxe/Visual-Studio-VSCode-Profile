@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.DrawText3D(${1:x}, ${2:y}, ${3:z}, ${4:text})</string>
+	<key>name</key>
+	<string>QBCore.Functions.DrawText3D - Draw Text 3D</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsDrawText3D</string>
+	<key>uuid</key>
+	<string>253ACFD4-4EF0-5D5D-82FD-55C34D1A2D8A</string>
+</dict>
+</plist>

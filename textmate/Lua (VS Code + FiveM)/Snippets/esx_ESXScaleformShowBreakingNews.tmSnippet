@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Scaleform.ShowBreakingNews(title, msg, bottom, sec)</string>
+	<key>name</key>
+	<string>ESX.Scaleform.ShowBreakingNews - ShowBreakingNews</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXScaleformShowBreakingNews</string>
+	<key>uuid</key>
+	<string>EA473A6D-D964-57D8-91D7-BCC680ECC9E5</string>
+</dict>
+</plist>

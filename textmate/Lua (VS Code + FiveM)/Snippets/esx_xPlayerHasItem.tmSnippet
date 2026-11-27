@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.hasItem(item, metadata)</string>
+	<key>name</key>
+	<string>xPlayer.hasItem - hasItem</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerHasItem</string>
+	<key>uuid</key>
+	<string>053C0A3C-03F9-5B02-8526-4D6DF8EC5169</string>
+</dict>
+</plist>

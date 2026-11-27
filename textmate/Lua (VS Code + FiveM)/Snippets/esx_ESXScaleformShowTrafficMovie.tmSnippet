@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Scaleform.ShowTrafficMovie(sec)</string>
+	<key>name</key>
+	<string>ESX.Scaleform.ShowTrafficMovie - ShowTrafficMovie</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXScaleformShowTrafficMovie</string>
+	<key>uuid</key>
+	<string>CAA87EB8-B3E6-5E80-823A-790481CF967C</string>
+</dict>
+</plist>

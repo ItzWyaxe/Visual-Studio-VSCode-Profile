@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerServerEvent('QBCore:Server:AddItem', ${1:item}, ${2:amount}, slot, info)</string>
+	<key>name</key>
+	<string>QBCore:Server:AddItem - Give Player a Item</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreServerAddItem</string>
+	<key>uuid</key>
+	<string>2BC19EF8-3147-5F64-BAC4-656FA442D184</string>
+</dict>
+</plist>

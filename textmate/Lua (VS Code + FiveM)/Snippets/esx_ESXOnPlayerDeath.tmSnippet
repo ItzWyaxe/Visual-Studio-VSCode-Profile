@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>AddEventHandler('esx:onPlayerDeath', function(data)
+   print('oops.. Player is death')
+end)</string>
+	<key>name</key>
+	<string>ESX:onPlayerDeath - onPlayerDeath</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXOnPlayerDeath</string>
+	<key>uuid</key>
+	<string>2ED73DC9-FE4D-50CE-99EA-554787907C39</string>
+</dict>
+</plist>

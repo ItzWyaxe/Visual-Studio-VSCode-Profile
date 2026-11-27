@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetCoords(${1:entity})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetCoords - Get Coords of entity</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetCoords</string>
+	<key>uuid</key>
+	<string>03E1009C-9D99-5FE4-8835-FC1C11A35AC4</string>
+</dict>
+</plist>

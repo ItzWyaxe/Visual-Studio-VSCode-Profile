@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>local data2 = 'data'
+ESX.TriggerServerCallback('esx:bestframework', function(data)
+   print(data)
+end, data2)</string>
+	<key>name</key>
+	<string>ESX.TriggerServerCallback - TriggerServerCallback</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXTriggerServerCallback</string>
+	<key>uuid</key>
+	<string>19BCBC22-2295-5916-8868-A721BE6DEEF8</string>
+</dict>
+</plist>

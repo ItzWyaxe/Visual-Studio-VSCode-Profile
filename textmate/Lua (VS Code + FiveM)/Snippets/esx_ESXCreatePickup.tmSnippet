@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.CreatePickup(type, name, count, label, playerId, components, tintIndex)</string>
+	<key>name</key>
+	<string>ESX.CreatePickup - CreatePickup</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXCreatePickup</string>
+	<key>uuid</key>
+	<string>C953451A-99CA-593F-AC35-3CDD5A17630E</string>
+</dict>
+</plist>

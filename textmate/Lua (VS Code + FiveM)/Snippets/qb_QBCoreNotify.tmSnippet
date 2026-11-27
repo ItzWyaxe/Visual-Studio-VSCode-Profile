@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerClientEvent('QBCore:Notify', ${1:source}, ${2:text}, ${3:type}, ${4:length})</string>
+	<key>name</key>
+	<string>QBCore:Notify - Send Notification (Server)</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreNotify</string>
+	<key>uuid</key>
+	<string>E54E1B40-C0C3-5E99-9517-FDB7A1E328CF</string>
+</dict>
+</plist>

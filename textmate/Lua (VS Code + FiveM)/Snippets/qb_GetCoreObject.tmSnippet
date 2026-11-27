@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>local QBCore = exports['qb-core']:GetCoreObject()</string>
+	<key>name</key>
+	<string>GetCoreObject - Get the Core Object from QB Core</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>GetCoreObject</string>
+	<key>uuid</key>
+	<string>E78418C0-8A1B-52A0-8A6E-F230956D233B</string>
+</dict>
+</plist>

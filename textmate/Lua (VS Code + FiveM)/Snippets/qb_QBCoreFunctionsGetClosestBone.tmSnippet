@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetClosestBone(${1:entity}, ${2:list})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetClosestBone - Get closest Bone</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetClosestBone</string>
+	<key>uuid</key>
+	<string>0728EFDD-3071-5A31-94D5-FE3D7BDF6C02</string>
+</dict>
+</plist>

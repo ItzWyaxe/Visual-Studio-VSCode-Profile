@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>local coords = GetEntityCoords(PlayerPedId())
+ESX.ShowFloatingHelpNotification('Your Notification', vector3(coords.x, coords.y, coords.z))</string>
+	<key>name</key>
+	<string>ESX.ShowFloatingHelpNotification - ShowFloatingHelpNotification</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXShowFloatingHelpNotification</string>
+	<key>uuid</key>
+	<string>880242E6-3D7E-545B-8E72-615960B0C6DC</string>
+</dict>
+</plist>

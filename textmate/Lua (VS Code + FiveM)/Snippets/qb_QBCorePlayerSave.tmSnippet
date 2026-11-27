@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.Save(${1:source})</string>
+	<key>name</key>
+	<string>QBCore.Player.Save - Save Player by Source ID</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerSave</string>
+	<key>uuid</key>
+	<string>BF04FB01-7DB0-5C19-831E-7BBF4A71EFF8</string>
+</dict>
+</plist>

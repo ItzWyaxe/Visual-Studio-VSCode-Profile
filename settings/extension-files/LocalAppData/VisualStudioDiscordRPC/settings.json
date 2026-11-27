@@ -1,0 +1,16 @@
+{
+  "RichPresenceEnabled": true,
+  "Language": "English",
+  "LargeIconPlug": "ExtensionIconPlug",
+  "SmallIconPlug": "VisualStudioVersionIconPlug",
+  "DetailsPlug": "FileNameTextPlug",
+  "StatePlug": "SolutionNameTextPlug",
+  "TimerPlug": "FileScopeTimerPlug",
+  "FirstButtonPlug": "NoneButtonPlug",
+  "SecondButtonPlug": "NoneButtonPlug",
+  "ApplicationID": "914622396630175855",
+  "UpdateTimeout": 1000,
+  "Version": "1.7.8",
+  "UpdateNotifications": true,
+  "TranslationsPath": "Translations/"
+}

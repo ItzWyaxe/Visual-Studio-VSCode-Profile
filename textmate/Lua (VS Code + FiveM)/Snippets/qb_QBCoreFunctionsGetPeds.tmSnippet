@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetPeds(ignoreList)</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetPeds - Get All Peds</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetPeds</string>
+	<key>uuid</key>
+	<string>B5019093-FD3B-515A-8E29-A5989588291D</string>
+</dict>
+</plist>

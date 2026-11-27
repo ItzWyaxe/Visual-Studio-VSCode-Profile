@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.DeleteVehicle(${1:vehicle})</string>
+	<key>name</key>
+	<string>QBCore.Functions.DeleteVehicle - Delete Vehicle</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsDeleteVehicle</string>
+	<key>uuid</key>
+	<string>DC9DF268-A54C-566F-B156-3B0FD5435EAB</string>
+</dict>
+</plist>

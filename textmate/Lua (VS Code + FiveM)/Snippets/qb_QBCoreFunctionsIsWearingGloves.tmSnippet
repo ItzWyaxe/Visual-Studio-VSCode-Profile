@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.IsWearingGloves()</string>
+	<key>name</key>
+	<string>QBCore.Functions.IsWearingGloves - Is Player wearing gloves</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsIsWearingGloves</string>
+	<key>uuid</key>
+	<string>76EC38A5-B719-561B-B2E2-AB48ECBF9D79</string>
+</dict>
+</plist>

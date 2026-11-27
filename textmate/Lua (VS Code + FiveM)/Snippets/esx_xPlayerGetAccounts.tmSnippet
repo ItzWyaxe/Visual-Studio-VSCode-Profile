@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.getAccounts()</string>
+	<key>name</key>
+	<string>xPlayer.getAccounts - getAccounts</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerGetAccounts</string>
+	<key>uuid</key>
+	<string>CB6B9DFB-8683-5E0D-B534-FDD5CD0FB19E</string>
+</dict>
+</plist>

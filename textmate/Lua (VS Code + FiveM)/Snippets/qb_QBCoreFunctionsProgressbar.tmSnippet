@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.Progressbar(name, label, duration, useWhileDead, canCancel, disableControls, animation, prop, propTwo, onFinish, onCancel)</string>
+	<key>name</key>
+	<string>QBCore.Functions.Progressbar - Play Progressbar</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsProgressbar</string>
+	<key>uuid</key>
+	<string>C22DA86A-76DB-5E8C-8DC7-FBB46F52F0FA</string>
+</dict>
+</plist>

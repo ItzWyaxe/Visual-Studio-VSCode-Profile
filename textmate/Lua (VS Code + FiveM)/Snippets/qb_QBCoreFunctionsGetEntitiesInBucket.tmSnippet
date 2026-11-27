@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetEntitiesInBucket(${1:bucket})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetEntitiesInBucket - Will return an array of all the entities inside the current bucket (not for player entities, use GetPlayersInBucket for that)</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetEntitiesInBucket</string>
+	<key>uuid</key>
+	<string>E9A95770-DC6E-5A4D-906B-5220CE213F2E</string>
+</dict>
+</plist>

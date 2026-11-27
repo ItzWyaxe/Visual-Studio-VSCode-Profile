@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetPlayerByCitizenId(${1:citizenid})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetPlayerByCitizenId - Get Player Object via Citizen ID</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetPlayerByCitizenId</string>
+	<key>uuid</key>
+	<string>E0C758A5-E9DA-5507-8335-6A6F1903B354</string>
+</dict>
+</plist>

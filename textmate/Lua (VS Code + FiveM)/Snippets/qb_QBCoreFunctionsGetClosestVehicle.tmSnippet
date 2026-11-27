@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetClosestVehicle(${1:coords})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetClosestVehicle - Get closest Vehicle</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetClosestVehicle</string>
+	<key>uuid</key>
+	<string>CDA1F30E-9541-59E2-8559-81242BA3735B</string>
+</dict>
+</plist>

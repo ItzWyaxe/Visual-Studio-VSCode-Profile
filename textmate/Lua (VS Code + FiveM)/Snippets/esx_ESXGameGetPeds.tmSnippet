@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.GetPeds(peds)</string>
+	<key>name</key>
+	<string>ESX.Game.GetPeds - GetPeds</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameGetPeds</string>
+	<key>uuid</key>
+	<string>471BD123-91DF-5F8B-9EA7-2DF3996EE1DA</string>
+</dict>
+</plist>

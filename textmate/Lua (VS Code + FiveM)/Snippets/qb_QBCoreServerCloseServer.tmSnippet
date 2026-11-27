@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>TriggerServerEvent('QBCore:Server:CloseServer', ${1:reason})</string>
+	<key>name</key>
+	<string>QBCore:Server:CloseServer - Close the Server(ADMIN)</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreServerCloseServer</string>
+	<key>uuid</key>
+	<string>373B993C-E108-57C3-8EC3-F40DF0C2BC44</string>
+</dict>
+</plist>

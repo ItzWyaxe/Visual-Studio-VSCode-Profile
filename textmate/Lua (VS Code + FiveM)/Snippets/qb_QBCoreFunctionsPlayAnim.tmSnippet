@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.PlayAnim(${1:animDict}, ${2:animName}, ${3:upperbodyOnly}, ${4:duration})</string>
+	<key>name</key>
+	<string>QBCore.Functions.PlayAnim - Play Animation</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsPlayAnim</string>
+	<key>uuid</key>
+	<string>0E6FB735-786F-5AD0-9C1E-D5719632F54D</string>
+</dict>
+</plist>

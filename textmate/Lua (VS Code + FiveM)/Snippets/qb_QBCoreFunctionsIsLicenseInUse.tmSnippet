@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.IsLicenseInUse(${1:license})</string>
+	<key>name</key>
+	<string>QBCore.Functions.IsLicenseInUse - Is a Player with the License on the server?</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsIsLicenseInUse</string>
+	<key>uuid</key>
+	<string>607F7B01-6085-52AA-8E65-0B43551A3424</string>
+</dict>
+</plist>

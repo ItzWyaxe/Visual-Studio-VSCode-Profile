@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.SpawnClear(${1:coords}, ${2:radius})</string>
+	<key>name</key>
+	<string>QBCore.Functions.SpawnClear - Is Spawnpoint Clear?</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsSpawnClear</string>
+	<key>uuid</key>
+	<string>D3563A6D-2E6C-5395-ABEE-411F8A98436E</string>
+</dict>
+</plist>

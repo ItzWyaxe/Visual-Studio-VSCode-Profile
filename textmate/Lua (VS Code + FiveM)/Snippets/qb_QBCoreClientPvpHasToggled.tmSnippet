@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>AddEventHandler('QBCore:Client:PvpHasToggled', function()
+
+end</string>
+	<key>name</key>
+	<string>QBCore:Client:PvpHasToggled - AddEventHandler on PVP State changed</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreClientPvpHasToggled</string>
+	<key>uuid</key>
+	<string>C9859455-77EF-5663-A5C8-EDA6FE3F8CF0</string>
+</dict>
+</plist>

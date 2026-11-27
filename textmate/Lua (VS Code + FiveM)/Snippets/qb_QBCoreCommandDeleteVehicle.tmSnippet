@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>AddEventHandler('QBCore:Command:DeleteVehicle', function()
+
+end</string>
+	<key>name</key>
+	<string>QBCore:Command:DeleteVehicle - AddEventHandler on Delete Vehicle command ran</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreCommandDeleteVehicle</string>
+	<key>uuid</key>
+	<string>402D6E23-BD47-517C-9D3A-852F54F2AA72</string>
+</dict>
+</plist>

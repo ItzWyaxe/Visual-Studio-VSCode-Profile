@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.SetCreditCard(${1:cardNumber})</string>
+	<key>name</key>
+	<string>Player.Functions.SetCreditCard - Set Creditcard number</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsSetCreditCard</string>
+	<key>uuid</key>
+	<string>768546AB-D7E6-50C5-A1AE-94C3FF747406</string>
+</dict>
+</plist>

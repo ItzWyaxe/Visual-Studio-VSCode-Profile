@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Math.Round(val, numDecimals)</string>
+	<key>name</key>
+	<string>ESX.Math.Round - Math.round</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXMathRound</string>
+	<key>uuid</key>
+	<string>4336C147-4AA9-5E8A-B214-68B56AE31C2C</string>
+</dict>
+</plist>

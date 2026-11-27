@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.SetMetaData(${1:meta}, ${2:data})</string>
+	<key>name</key>
+	<string>Player.Functions.SetMetaData - Set player metadata</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsSetMetaData</string>
+	<key>uuid</key>
+	<string>7CCA2B91-AA6D-5105-ACED-EFC9C91D6A44</string>
+</dict>
+</plist>

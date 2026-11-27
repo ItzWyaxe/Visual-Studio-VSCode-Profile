@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetClosestPlayer(${1:coords})</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetClosestPlayer - Get closest Player</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetClosestPlayer</string>
+	<key>uuid</key>
+	<string>993A8936-9164-5087-9021-899A21C653D4</string>
+</dict>
+</plist>

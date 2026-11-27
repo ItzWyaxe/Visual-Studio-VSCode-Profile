@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.UseItem(${1:source},${2:itemName})</string>
+	<key>name</key>
+	<string>QBCore.Functions.UseItem - Force the Player of the ID to use item.</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsUseItem</string>
+	<key>uuid</key>
+	<string>002B1C0C-94C0-5F33-B35C-BF090D04454D</string>
+</dict>
+</plist>

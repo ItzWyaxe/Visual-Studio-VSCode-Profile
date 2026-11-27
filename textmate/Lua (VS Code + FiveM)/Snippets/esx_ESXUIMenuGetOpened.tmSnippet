@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.UI.Menu.GetOpened(type, namespace, name)</string>
+	<key>name</key>
+	<string>ESX.UI.Menu.GetOpened - GetOpened</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXUIMenuGetOpened</string>
+	<key>uuid</key>
+	<string>34CF6048-F434-575B-8706-EA04B9249E83</string>
+</dict>
+</plist>

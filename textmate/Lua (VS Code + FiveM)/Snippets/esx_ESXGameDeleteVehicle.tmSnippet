@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.DeleteVehicle(veh)</string>
+	<key>name</key>
+	<string>ESX.Game.DeleteVehicle - DeleteVehicle</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameDeleteVehicle</string>
+	<key>uuid</key>
+	<string>6A7E624D-8F53-53FC-B22D-4DF0C9AB398E</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Streaming.RequestWeaponAsset(hash, cb)</string>
+	<key>name</key>
+	<string>ESX.Streaming.RequestWeaponAsset - RequestWeaponAsset</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXStreamingRequestWeaponAsset</string>
+	<key>uuid</key>
+	<string>524F7B44-F10E-50BF-A5E5-519E7AF089DB</string>
+</dict>
+</plist>

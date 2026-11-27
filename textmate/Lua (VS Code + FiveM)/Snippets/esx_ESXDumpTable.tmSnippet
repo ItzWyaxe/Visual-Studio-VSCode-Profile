@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.DumpTable(table)</string>
+	<key>name</key>
+	<string>ESX.DumpTable - DumpTable</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXDumpTable</string>
+	<key>uuid</key>
+	<string>DE83FE12-E573-51B2-9D5F-A11F73EE8B87</string>
+</dict>
+</plist>

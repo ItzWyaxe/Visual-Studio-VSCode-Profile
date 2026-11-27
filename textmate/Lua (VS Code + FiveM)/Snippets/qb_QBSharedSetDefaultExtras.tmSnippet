@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBShared.SetDefaultVehicleExtras(${1:vehicle}, ${2:config})</string>
+	<key>name</key>
+	<string>QBShared.SetDefaultExtras - Set Vehicle Default Extras with a config</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBSharedSetDefaultExtras</string>
+	<key>uuid</key>
+	<string>B7374280-E714-5B81-964E-610B6535A1F1</string>
+</dict>
+</plist>

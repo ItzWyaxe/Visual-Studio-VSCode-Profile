@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>xPlayer.removeWeaponAmmo(weaponName, ammoCount)</string>
+	<key>name</key>
+	<string>xPlayer.removeWeaponAmmo - removeWeaponAmmo</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>xPlayerRemoveWeaponAmmo</string>
+	<key>uuid</key>
+	<string>F576A2A8-5A9D-5016-B5E5-83BB803B4617</string>
+</dict>
+</plist>

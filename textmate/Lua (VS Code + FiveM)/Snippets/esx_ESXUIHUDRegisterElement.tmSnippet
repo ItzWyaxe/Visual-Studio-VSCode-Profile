@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.UI.HUD.RegisterElement(name, index, prio, html, data)</string>
+	<key>name</key>
+	<string>ESX.UI.HUD.RegisterElement - RegisterElement</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXUIHUDRegisterElement</string>
+	<key>uuid</key>
+	<string>C9CA2F47-0727-5D9B-B5A4-DE4C886E4FD7</string>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>local Timeout = ESX.SetTimeout(5000, function()
+   print('xD')
+end)</string>
+	<key>name</key>
+	<string>ESX.SetTimeout - SetTimeout</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXSetTimeout</string>
+	<key>uuid</key>
+	<string>586DB99C-8348-5F8C-A712-F7E3ECB70A18</string>
+</dict>
+</plist>

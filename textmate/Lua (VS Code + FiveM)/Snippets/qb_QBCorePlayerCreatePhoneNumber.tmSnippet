@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.CreatePhoneNumber()</string>
+	<key>name</key>
+	<string>QBCore.Player.CreatePhoneNumber - Create Phone Number</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerCreatePhoneNumber</string>
+	<key>uuid</key>
+	<string>486634B6-364B-5D44-8A14-B92E4B9D9C81</string>
+</dict>
+</plist>

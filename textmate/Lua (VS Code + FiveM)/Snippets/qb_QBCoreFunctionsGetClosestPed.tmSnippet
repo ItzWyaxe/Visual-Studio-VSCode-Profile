@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Functions.GetClosestPed(${1:coords}, ignoreList)</string>
+	<key>name</key>
+	<string>QBCore.Functions.GetClosestPed - Get closest Peds</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCoreFunctionsGetClosestPed</string>
+	<key>uuid</key>
+	<string>EE34D84B-FCF9-55BC-A63C-D4FD6C7C65BD</string>
+</dict>
+</plist>

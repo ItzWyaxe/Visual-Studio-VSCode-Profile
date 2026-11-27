@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>Player.Functions.RemoveItem(${1:item}, ${2:amount}, ${3:slot})</string>
+	<key>name</key>
+	<string>Player.Functions.RemoveItem - Give Player item</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>PlayerFunctionsRemoveItem</string>
+	<key>uuid</key>
+	<string>DFA731F0-F57F-58C9-BBBA-7FAD2C04D82E</string>
+</dict>
+</plist>

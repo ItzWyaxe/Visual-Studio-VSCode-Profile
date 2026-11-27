@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.GetVehicleProperties(veh)</string>
+	<key>name</key>
+	<string>ESX.Game.GetVehicleProperties - GetVehicleProperties</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameGetVehicleProperties</string>
+	<key>uuid</key>
+	<string>E06D5075-068C-59E8-A206-2F6A5FEAAC71</string>
+</dict>
+</plist>

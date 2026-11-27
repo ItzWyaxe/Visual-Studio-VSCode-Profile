@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>QBCore.Player.CreateWalletId()</string>
+	<key>name</key>
+	<string>QBCore.Player.CreateWalletId - Create Crypto Wallet Id</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>QBCorePlayerCreateWalletId</string>
+	<key>uuid</key>
+	<string>73BBEF9B-3B79-5EB9-9A0C-2C64BA46CF17</string>
+</dict>
+</plist>

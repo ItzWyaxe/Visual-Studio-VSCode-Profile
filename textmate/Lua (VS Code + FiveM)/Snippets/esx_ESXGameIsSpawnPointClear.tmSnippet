@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.Game.IsSpawnPointClear(pos, dist)</string>
+	<key>name</key>
+	<string>ESX.Game.IsSpawnPointClear - IsSpawnPointClear</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXGameIsSpawnPointClear</string>
+	<key>uuid</key>
+	<string>F54A54B0-CE9A-5B6D-A3FE-6550E9D29228</string>
+</dict>
+</plist>

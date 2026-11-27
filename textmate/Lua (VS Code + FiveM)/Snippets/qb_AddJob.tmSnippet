@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>exports['qb-core']:AddJob(${1:jobName}, ${2:jobInfo})</string>
+	<key>name</key>
+	<string>AddJob - Create a single Job</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>AddJob</string>
+	<key>uuid</key>
+	<string>D3062BAF-A463-554D-B41E-7D1B1C297460</string>
+</dict>
+</plist>

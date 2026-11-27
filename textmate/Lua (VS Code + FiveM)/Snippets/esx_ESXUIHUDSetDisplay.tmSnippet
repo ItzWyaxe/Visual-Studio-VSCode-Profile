@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>ESX.UI.HUD.SetDisplay(opacity)</string>
+	<key>name</key>
+	<string>ESX.UI.HUD.SetDisplay - SetDisplay</string>
+	<key>scope</key>
+	<string>source.lua</string>
+	<key>tabTrigger</key>
+	<string>ESXUIHUDSetDisplay</string>
+	<key>uuid</key>
+	<string>A92F11F8-D022-55EB-BC72-55625132E59D</string>
+</dict>
+</plist>
